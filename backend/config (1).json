@@ -1,0 +1,38 @@
+{
+	"Environment" : [
+			{"ENVDEV" :"Development",
+			"ENVQA" :"Quality",
+			"ENVTEST" :"Test",
+			"ENVPROD" :"Production"
+			}],
+	"Databases" : [ 		{
+				"DATABASEDEV"  :"tenantdb",
+				"DATABASEQA"  :"db name",
+				"DATABASETEST"  :"db name",
+				"DATABASEPROD"  :"db name"
+	}],
+	"Hosts" : [ 		{
+				"HOSTDEV"  :"192.168.1.11",
+				"HOSTQA"  :"Server hostname",
+				"HOSTTEST"  :"Server hostname",
+				"HOSTPROD"  :"Server hostname"
+	}],
+	"Ports" : [ 		{
+				"PORTDEV"  :"39015",
+				"PORTQA"  :"port number",
+				"PORTTEST"  :"port number",
+				"PORTPROD"  :"port number"
+	}],
+	"Users" : [ 		{
+				"USERDEV"  :"system",
+				"USERQA"  :"username",
+				"USERTEST"  :"username",
+				"USERPROD"  :"username"
+	}],
+	"Passwords" : [ 		{
+				"PASSDEV"  :"ChiragAcc1234",
+				"PASSQA"  :"password for user",
+				"PASSTEST"  :"password for user",
+				"PASSPROD"  :"password for user"
+	}]
+}

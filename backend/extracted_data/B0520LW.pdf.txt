@@ -1,0 +1,615 @@
+--- Extracted Data for B0520LW.pdf ---
+
+[PAGE 1]
+B0520LW/B0530W/B0540W Taiwan Semiconductor
+
+500mA, 20V - 40V Schottky Barrier Diode
+
+FEATURES ● Low power loss, high current capability, low VF ● Surface mount device type ● Moisture sensitivity level: level 1, per J-STD-020 ● RoHS Compliant ● Halogen-free according to IEC 61249-2-21
+
+KEY PARAMETERS PARAMETER VALUE UNIT
+
+IF
+
+500
+
+mA
+
+VRRM
+
+20 - 40
+
+V
+
+IFSM
+
+5.5
+
+A
+
+TJ MAX
+
+125
+
+°C
+
+APPLICATIONS ● Switching mode power supply (SMPS) ● Adapters ● Lighting application
+
+Package
+
+Configuration
+
+SOD-123
+
+Single Die
+
+MECHANICAL DATA ● Case: SOD-123 ● Molding compound meets UL 94 V-0 flammability rating ● Terminal: Matte tin plated leads, solderable per J-STD-002 ● Polarity: Indicated by cathode band ● Weight: 10.0mg (approximately)
+
+SOD-123
+
+ABSOLUTE MAXIMUM RATINGS (TA = 25°C unless otherwise noted) PARAMETER
+
+SYMBOL B0520LW
+
+B0530W
+
+B0540W UNIT
+
+Marking code on the device
+
+SD
+
+SE
+
+SF
+
+Power Dissipation
+
+PD
+
+410
+
+mW
+
+Repetitive peak reverse voltage
+
+VRRM
+
+20
+
+30
+
+40
+
+V
+
+Reverse voltage, total rms value
+
+VR(RMS)
+
+14
+
+21
+
+28
+
+V
+
+Forward current Surge peak forward current, 8.3ms single half sine-wave superimposed on rated load Junction temperature
+
+IF
+
+IFSM
+
+TJ
+
+500
+
+5.5
+
+55 to +125
+
+mA
+
+A
+
+°C
+
+Storage temperature
+
+TSTG
+
+55 to +125
+
+°C
+
+1 Version:J2112
+
+
+
+----------------------------------------
+
+[PAGE 2]
+B0520LW/B0530W/B0540W Taiwan Semiconductor
+
+THERMAL PERFORMANCE
+
+PARAMETER
+
+SYMBOL
+
+TYP
+
+UNIT
+
+Junction-to-ambient thermal resistance
+
+RӨJA
+
+244
+
+°C/W
+
+ELECTRICAL SPECIFICATIONS (TA = 25°C unless otherwise noted) PARAMETER
+
+CONDITIONS
+
+SYMBOL
+
+VALUE
+
+UNIT
+
+B0520LW
+
+IR = 250μA
+
+20
+
+V
+
+Reverse Breakdown Voltage (Minimum Value)
+
+B0530W
+
+IR = 130μA
+
+VBR
+
+30
+
+V
+
+B0540W
+
+IR = 20μA
+
+40
+
+V
+
+B0520LW
+
+0.300
+
+V
+
+B0530W
+
+IF = 100mA
+
+0.375
+
+V
+
+B0540W
+
+
+
+V
+
+Forward voltage(1) (Maximum Value)
+
+B0520LW
+
+B0530W
+
+IF = 500mA
+
+VF
+
+0.385
+
+0.430
+
+V
+
+V
+
+B0540W
+
+0.510
+
+V
+
+B0520LW
+
+
+
+V
+
+B0530W
+
+IF = 1000mA
+
+
+
+V
+
+B0540W
+
+0.620
+
+V
+
+B0520LW
+
+75
+
+µA
+
+B0530W
+
+VR = 10V
+
+
+
+µA
+
+B0540W
+
+
+
+µA
+
+B0520LW
+
+
+
+µA
+
+B0530W
+
+VR = 15V
+
+20
+
+µA
+
+B0540W
+
+
+
+µA
+
+Reverse current @ rated VR (Maximum Value)
+
+(2)
+
+B0520LW
+
+B0530W
+
+VR = 20V
+
+IR
+
+250
+
+
+
+µA
+
+µA
+
+B0540W
+
+10
+
+µA
+
+B0520LW
+
+
+
+µA
+
+B0530W
+
+VR = 30V
+
+130
+
+µA
+
+B0540W
+
+
+
+µA
+
+B0520LW
+
+
+
+µA
+
+B0530W
+
+VR = 40V
+
+
+
+µA
+
+B0540W
+
+20
+
+µA
+
+Junction capacitance
+
+1MHz, VR = 0V
+
+CJ
+
+170
+
+pF
+
+ORDERING INFORMATION ORDERING CODE(1)
+
+B05x RHG
+
+PACKAGE SOD-123
+
+PACKING
+
+3,000 / 7’’ Tape & Reel
+
+Notes: 1. "x" defines voltage from 20V(B0520LW) to 40V(B0540W)
+
+2 Version:J2112
+
+
+
+----------------------------------------
+
+[PAGE 3]
+B0520LW/B0530W/B0540W Taiwan Semiconductor
+
+CHARACTERISTICS CURVES (TA = 25°C unless otherwise noted)
+
+Fig.1 Forward Characteristics
+
+Fig.2 Forward Current Derating Curve
+
+1
+
+0.75
+
+)
+
+A
+
+B0530W
+
+(
+
+t n e r r u C d r a w r o F s u o e n a t n a t s n I
+
+0.1
+
+B0520LW
+
+B0540W
+
+)
+
+A
+
+(
+
+t n e r r u C d r a w r o F n a e M O I
+
+0.5
+
+0.25
+
+, F I
+
+0.01
+
+0
+
+0.1
+
+0.2
+
+0.3
+
+0.4
+
+0.5
+
+0.6
+
+0.7
+
+25
+
+50
+
+75
+
+100
+
+125
+
+VF, Instantaneous Forward Voltage (V)
+
+TL , Lead Temperature (°C)
+
+Fig.3 Power Derating Curve
+
+Fig.4 Typical Capacitance vs. Reverse Voltage
+
+500
+
+1000
+
+10
+
+)
+
+W m
+
+( n o i t a p s s D
+
+i
+
+i
+
+r e w o P
+
+400
+
+300
+
+200
+
+) F p (
+
+e c n a t i c a p a C
+
+l
+
+a t o T
+
+, T C
+
+100
+
+1
+
+0.1
+
+10 0.01
+
+UF1DLW
+
+TJ=125°C
+
+TJ=25°C
+
+100
+
+Pulse width
+
+0
+
+0
+
+25
+
+50
+
+75
+
+100
+
+125
+
+0.001 1
+
+0.3 0
+
+0.4 5
+
+0.5
+
+0.6 10
+
+0.7
+
+15
+
+0.8
+
+0.9 20
+
+1
+
+25
+
+1.1
+
+Ambient Temperature (°C)
+
+VR, Reverse Voltage (V)
+
+3 Version:J2112
+
+1.2
+
+)
+
+A
+
+(
+
+
+
+----------------------------------------
+
+[PAGE 4]
+B0520LW/B0530W/B0540W Taiwan Semiconductor
+
+PACKAGE OUTLINE DIMENSIONS
+
+SOD-123
+
+SUGGESTED PAD LAYOUT
+
+Notes: This recommended for reference purposes only. Please consult your manufacturing group to ensure your PCB design guidelines are met.
+
+land pattern
+
+is
+
+4 Version:J2112
+
+
+
+----------------------------------------
+
+[PAGE 5]
+B0520LW/B0530W/B0540W Taiwan Semiconductor
+
+Notice
+
+Specifications of the products displayed herein are subject to change without notice. TSC or anyone on its behalf, assumes no responsibility or liability for any errors or inaccuracies.
+
+Purchasers are solely responsible for the choice, selection, and use of TSC products and TSC assumes no liability for application assistance or the design of Purchasers’ products.
+
+Information contained herein is intended to provide a product description only. No license, express or implied, to any intellectual property rights is granted by this document. Except as provided in TSC’s terms and conditions of sale for such products, TSC assumes no liability whatsoever, and disclaims any express or implied warranty, relating to sale and/or use of TSC products including liability or warranties relating to fitness for a particular purpose, merchantability, or infringement of any patent, copyright, or other intellectual property right.
+
+The products shown herein are not designed for use in medical, life-saving, or life-sustaining applications. Customers using or selling these products for use in such applications do so at their own risk and agree to fully indemnify TSC for any damages resulting from such improper use or sale.
+
+5 Version:J2112
+
+
+
+----------------------------------------
+

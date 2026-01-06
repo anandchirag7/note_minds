@@ -1,0 +1,246 @@
+--- Extracted Data for 7m.pdf ---
+
+[PAGE 1]
+7M MHz Crystal
+
+Features (cid:31) Frequency range : 10MHz to 114MHz (cid:31) Ceramic SMD package (cid:31) Seam sealing (cid:31) External dimensions (mm) L : 3.2 x W : 2.5 x H : 0.7 (cid:31) RoHS compliant & Pb free
+
+Applications (cid:31) Bluetooth, Wireless LAN (cid:31) Cellular phone, Pager, DSC (cid:31) Display, TV (cid:31) Computer peripherals (cid:31) Consumer products
+
+Electrical Characteristics
+
+Item
+
+7M
+
+Conditions
+
+Frequency Range
+
+F0
+
+10MHz ~ 114MHz
+
+Frequency Tolerance
+
+Ftol
+
+±30ppm, ±20ppm, ±10ppm
+
+at 25°C
+
+Frequency Stability over Operating Temperature Range (refer to 25°C)
+
+Operating Temperature Range
+
+Fstab
+
+TOTR
+
+±30 ppm ±20 ppm ±10 ppm ±10 ppm ±30 ppm ±20 ppm ±15 ppm ±60 ppm -20°C ~ +70°C -40°C ~ +85°C -40°C ~ +125°C
+
+20°C ~ +70°C
+
+30°C ~ +85°C
+
+40°C ~ +85°C
+
+40°C ~ +125°C
+
+Shunt Capacitance
+
+C0
+
+3pF Max.
+
+Drive Level
+
+DL
+
+1 ~ 200μW (100μW Typ.)
+
+Load Capacitance
+
+CL
+
+6pF, 7pF, 8pF, 9pF, 10pF 12pF, 16pF, 18pF, 20pF
+
+Aging (at 25°C ± 3°C, first year)
+
+Faging
+
+±3ppm Max.
+
+Note [1]
+
+Storage Temperature Range
+
+TSTR
+
+40°C ~ +85°C
+
+Notes: [1] Please contact us for low aging +/-1ppm grade crystals.
+
+Motional Resistance (ESR)
+
+Fundamental
+
+3rd Overtone
+
+10 ~ 12 MHz 12 ~ 16 MHz 16 ~ 20 MHz 20 ~ 64 MHz
+
+150Ω Max. 80Ω Max. 60Ω Max. 50Ω Max.
+
+60 ~ 80 MHz 80 ~ 114 MHz
+
+80Ω Max. 60Ω Max.
+
+Rev. 1.09
+
+Page 1
+
+www.txccrystal.com
+
+
+
+----------------------------------------
+
+[PAGE 2]
+Dimensions
+
+Ordering Information
+
+7M
+
+
+
+20.000M A H E
+
+Frequency in Hz
+
+Please contact us for available frequencies
+
+Frequency Tolerance (at 25°C)
+
+A D E
+
+±30 ppm ±20 ppm ±10 ppm
+
+Frequency Stability (over Temp.)
+
+A D E T H I J K
+
+±30 ppm ( -20°C ~ +70°C ) ±20 ppm ( -20°C ~ +70°C ) ±10 ppm ( -20°C ~ +70°C ) ±10 ppm ( -30°C ~ +85°C ) ±30 ppm ( -40°C ~ +85°C ) ±20 ppm ( -40°C ~ +85°C ) ±15 ppm ( -40°C ~ +85°C ) ±60 ppm ( -40°C ~ +125°C )
+
+Rev. 1.09
+
+Page 2
+
+
+
+7M MHz Crystal
+
+T
+
+Packaging Method
+
+T
+
+Tape & Reel
+
+Load Capacitance
+
+B Y V C Q E I J K
+
+6 pF 7 pF 8 pF 9 pF 10 pF 12 pF 16 pF 18 pF 20 pF
+
+www.txccrystal.com
+
+
+
+----------------------------------------
+
+[PAGE 3]
+Packing
+
+(Unit: mm)
+
+Reflow Profile
+
+Solder melting point : 220°C ± 10°C, 60 sec. Min. Peak temperature : 260°C ± 10°C, 10 sec. Min.
+
+(°C)
+
+10 sec
+
+260
+
+220
+
+180
+
+150
+
+120 sec
+
+60 sec
+
+Time (sec)
+
+Rev. 1.09
+
+Page 3
+
+7M MHz Crystal
+
+(Unit: mm)
+
+www.txccrystal.com
+
+
+
+----------------------------------------
+
+[PAGE 4]
+Mouser Electronics
+
+Authorized Distributor
+
+Click to View Pricing, Inventory, Delivery & Lifecycle Information:
+
+TXC Corporation:
+
+7M-12.000MAAJ-T 7M-12.288MAAJ-T 7M-13.000MAAJ-T 7M-13.560MAAJ-T 7M-14.31818MAAJ-T 7M- 16.000MAAJ-T 7M-16.384MAAJ-T 7M-16.9344MAAJ-T 7M-18.432MAAJ-T 7M-19.200MAAJ-T 7M-20.000MAAJ-T
+
+7M-24.000MAAJ-T 7M-24.576MAAJ-T 7M-25.000MAAJ-T 7M-26.000MAAJ-T 7M-27.000MAAJ-T 7M-27.120MAAJ-T
+
+7M-30.000MAAJ-T 7M-32.000MAAJ-T 7M-36.000MAAJ-T 7M-38.400MAAJ-T 7M-40.000MAAJ-T 7M-48.000MAAJ-
+
+T 7M-10.000MAAJ-T 7M-50.000MAAJ-T 7M-36.000MAHV-T 7M-16.000MAHV-T 7M-24.000MAHV-T 7M-
+
+10.000MAHV-T 7M-13.000MAHV-T 7M-32.000MAHV-T 7M-38.400MAHV-T 7M-50.000MAHV-T 7M-26.000MAKV-T
+
+7M-26.000MAHV-T 7M-27.120MAHV-T 7M-19.200MAHV-T 7M-25.000MAKV-T 7M-27.000MAKV-T 7M-
+
+37.400MAHV-T 7M-25.000MAHV-T 7M-40.000MAKV-T 7M-40.000MAHV-T 7M-27.000MAHV-T 7M-24.000MAKV-T
+
+7M-20.000MAHV-T 7M-12.288MAHV-T 7M-30.000MAHV-T 7M-48.000MAHV-T 7M-12.000MAHV-T 7M25070033
+
+7M26000028 7M20020003 7M25000196 7M24070019 7M24085001 7M24000218 7M25030004 7M12270003
+
+7M25000055 7M26070013 7M40000129 7M40000002 7M27000050 7M25070010 7M12000048 7M25000080
+
+7M40000009 7M25070060 7M25000003 7M25070018 7M16000099 7M25000013 7M25070025 7M48020003
+
+7M12070021 7M48000003 7M25000019 7M27100001 7M12070015 7M25070063 7M31270003 7M32030001
+
+7M50070014 7M24070016 7M12070005 7M12020002 7M38400010 7M24000174 7M25000018 7M24000138
+
+7M18470004 7M25000041 7M25000016 7M48070001 7M24077005 7M25070006 7M16090001 7M12000039
+
+7M27170001
+
+
+
+----------------------------------------
+

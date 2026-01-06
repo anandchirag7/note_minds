@@ -1,0 +1,59 @@
+{
+  "bank": "ICICI",
+  "source_file": "staement_icici.pdf",
+  "tables": [
+    {
+      "table_title": "Summary of Accounts held under Cust ID: 559704020 as on January 01, 2026",
+      "table_type": "summary",
+      "data": []
+    },
+    {
+      "table_title": "ACCOUNT DETAILS - INR",
+      "table_type": "summary",
+      "data": [
+        {
+          "raw": "ACCOUNT TYPE A/c BALANCE(I) FIXED DEPOSITS (LINKED) BAL.(II) TOTAL BALANCE(I+II) NOMINATION"
+        },
+        {
+          "raw": "Savings A/c 055101546288 13,113.58 0.00 13,113.58 Registered"
+        },
+        {
+          "raw": "Current A/c 055105005369 95.47 0.00 95.47 Not Registered"
+        },
+        {
+          "raw": "TOTAL 13,209.05 0.00 13,209.05"
+        }
+      ]
+    },
+    {
+      "table_title": "Statement of Transactions in Account Number: 000418250149 in INR for the period January 01, 2025 - January 01, 2026",
+      "table_type": "transactions",
+      "data": [
+        {
+          "txn_date": "2025-12-05",
+          "mode": null,
+          "description": "Trf frm SB 055101546288 5,000.00 4,12,636.00 TOTAL",
+          "debit": null,
+          "credit": 0.0,
+          "balance": 412636.0,
+          "amount": 0.0
+        }
+      ]
+    },
+    {
+      "table_title": "Statement of Transactions in Savings Account Number: 055101546288 in INR for the period January 01, 2025 - January 01, 2026",
+      "table_type": "transactions",
+      "data": [
+        {
+          "txn_date": "2025-12-31",
+          "mode": null,
+          "description": "055101546288:Int.Pd:30-09-2025 to 30-12-2025 55.00 13,113.58 TOTAL Account Related Other Information ACCOUNT TYPE ACCOUNT NUMBER MICR CODE IFSC CODE NAME OF NOMINEE Current 055105005369 560229032 ICIC0000551 - Savings 055101546288 560229032 ICIC0000551 - Nominee name is displayed only on specific consent of customer. Page 6 of 6 MR.CHIRAG ANAND Sincerely, Team ICICI Bank. This is a system-generated statement. Hence, it does not require any signature. Legends for transactions in your account statement VAT/MAT/NFS - Cash Withdrawal at other bank's ATM INF - Internet funds transfer in Linked accounts EBA - Transaction at ICICIDirect BIL - Internet bill payment or Funds transfer to third party VPS/IPS - Debit card transaction TOP - Mobile Recharge RTGS - Real Time Gross Settlement (Instant Transfer of Rs 2 Lakh and up to Rs 10 Lakh) NEFT - National Electronic Fund Transfer (Up to Rs 10 Lakh) \u2022 **Mode is available only for transaction done after August 6, 2013. \u2022 As per prevailing guidelines of the Income tax Act, 1961 if a valid PAN is not provided by the \u2022In absence of valid PAN, Form 15G / 15H shall not be treated as valid and tax will be deducted. Customer then tax shall be deducted at the prevailing rate or 20%, whichever is higher. \u2022In case your PAN is not updated in our record, please visit the nearest branch and provide a copy \u2022As per guidelines issued by CBDT on May 13, 2011, Form 16A (TDS Certificates) will be generated of the PAN card along with the original PAN card for verification. through the Income tax website for which the PAN of the customer needs to be necessarily updated \u2022The address of the customer in Form 16A will be the last updated address in the data base of the in Bank's record. Income tax department. REGD ADDRESS: \u201cLANDMARK\u201d, RACE COURSE CIRCLE, VADODARA - 390 007, INDIA (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)www.icicibank.com This is an authenticated intimation/statement. (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)Category of service: Banking & Financial Services. Customers are requested to immediately notify the Bank of any discrepancy in the statement (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)Registration No. MIV/ST/Bank & Finc/4. MHW1-WBG-M-05-Mar-12/148405000053 - 525322040/207/207 - Utility - 1 of 1 (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)PAN Based STC No. AAACI1195HSST001.",
+          "debit": null,
+          "credit": 73515.52,
+          "balance": 13113.58,
+          "amount": 73515.52
+        }
+      ]
+    }
+  ]
+}

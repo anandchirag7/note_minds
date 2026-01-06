@@ -1,0 +1,942 @@
+{
+  "bank": "ICICI",
+  "source_file": "staement_icici.pdf",
+  "transactions": [
+    {
+      "txn_date": "2025-01-01",
+      "description": "B/F",
+      "debit": null,
+      "credit": null,
+      "balance": 334756.0,
+      "amount": null
+    },
+    {
+      "txn_date": "2025-01-04",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 339756.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-02-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 344756.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-03-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 349756.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-03-31",
+      "description": "000418250149:Int.Pd:01-04-2024 to 31-03-2025",
+      "debit": 22880.0,
+      "credit": null,
+      "balance": 372636.0,
+      "amount": -22880.0
+    },
+    {
+      "txn_date": "2025-04-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 377636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-05-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 382636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-06-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 387636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-07-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 392636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-08-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 397636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-09-04",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 402636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-11-05",
+      "description": "Trf frm SB 055101546288",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 407636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-12-05",
+      "description": "Trf frm SB 055101546288 TOTAL 77,880.00 0.00 4,12,636.00 Statement of Transactions in Savings Account Number: 055101546288 in INR for the period January 01, 2025 - January 01, 2026",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 412636.0,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-01-01",
+      "description": "B/F UPI/BHARATPE.900604/Pay to BharatPe/FEDERAL",
+      "debit": null,
+      "credit": null,
+      "balance": 9848.1,
+      "amount": null
+    },
+    {
+      "txn_date": "2025-01-03",
+      "description": "BANK/505147688920/IBL5852f184df6446b38c8ab70 447306d79/",
+      "debit": 28.0,
+      "credit": null,
+      "balance": 9820.1,
+      "amount": -28.0
+    },
+    {
+      "txn_date": "2025-01-04",
+      "description": "Trf to PPF 000418250149 UPI/BHARATPE.900604/Pay to BharatPe/FEDERAL",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 4820.1,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-01-06",
+      "description": "BANK/121376392259/IBLd19fe95cd1d246898f438d9 af9c9504f/ UPI/ombk.AAEB182346/Payment from",
+      "debit": 28.0,
+      "credit": null,
+      "balance": 4792.1,
+      "amount": -28.0
+    },
+    {
+      "txn_date": "2025-01-08",
+      "description": "Ph/PPIW/460879922456/IBL80b0486a892744bca0d7 afac844b973c/ MMT/IMPS/500910379252/Inv/CHIRAG ANA/HDFC",
+      "debit": 78.0,
+      "credit": null,
+      "balance": 4714.1,
+      "amount": -78.0
+    },
+    {
+      "txn_date": "2025-01-09",
+      "description": "MOBILE BANKING Bank UPI/BHARATPE.900604/Pay to BharatPe/FEDERAL",
+      "debit": 6000.0,
+      "credit": null,
+      "balance": 10714.1,
+      "amount": -6000.0
+    },
+    {
+      "txn_date": "2025-01-10",
+      "description": "BANK/382789319373/IBLf26cdc697bed49e5a3cb35 2d15ed3991/ UPI/Q564567145@ybl/Payment from Ph/YES BANK",
+      "debit": 28.0,
+      "credit": null,
+      "balance": 10686.1,
+      "amount": -28.0
+    },
+    {
+      "txn_date": "2025-01-14",
+      "description": "LIMITE/163122361254/IBLdd850658e0d44d9dac2f8 88a5c94a954/ Page 2 of 6 MR.CHIRAG ANAND UPI/Q605160448@ybl/Payment from Ph/YES BANK",
+      "debit": 50.0,
+      "credit": null,
+      "balance": 10636.1,
+      "amount": -50.0
+    },
+    {
+      "txn_date": "2025-01-15",
+      "description": "LIMITE/488708403635/IBL8deeb0689a5645f080f760 e262a55d5c/ UPI/babulokii2644@o/UPI/CANARA",
+      "debit": 18.0,
+      "credit": null,
+      "balance": 10618.1,
+      "amount": -18.0
+    },
+    {
+      "txn_date": "2025-01-15",
+      "description": "BANK/538108436213/ICI862a3d5c71df4013acdce93 667b33441/ UPI/Q783691367@ybl/Payment from Ph/YES BANK",
+      "debit": 67.0,
+      "credit": null,
+      "balance": 10551.1,
+      "amount": -67.0
+    },
+    {
+      "txn_date": "2025-01-18",
+      "description": "LIMITE/199327620345/IBLc1fd306438794597a45300 537df450a1/ UPI/7757087924@ptye/UPI/HDFC BANK",
+      "debit": 360.0,
+      "credit": null,
+      "balance": 10191.1,
+      "amount": -360.0
+    },
+    {
+      "txn_date": "2025-01-20",
+      "description": "LTD/538622060321/ICI708b84d8534b4200b68fdf68 d65718e9/",
+      "debit": 490.0,
+      "credit": null,
+      "balance": 9701.1,
+      "amount": -490.0
+    },
+    {
+      "txn_date": "2025-02-05",
+      "description": "Trf to PPF 000418250149 BIL/ONL/000968814428/SIPG/FASTAG",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 4701.1,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-02-08",
+      "description": "SI/IT00101289688 BIL/ONL/000968817084/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 4601.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-02-08",
+      "description": "SI/IT00101289688 UPI/8472906943@ibl/Payment from Ph/State Bank Of",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 4501.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-02-09",
+      "description": "I/391213416431/IBLf24adb996f29485794955756f6bf 82fa/ MMT/IMPS/506006358470/Inv/CHIRAG ANA/HDFC",
+      "debit": 500.0,
+      "credit": null,
+      "balance": 4001.1,
+      "amount": -500.0
+    },
+    {
+      "txn_date": "2025-03-01",
+      "description": "MOBILE BANKING Bank",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 9001.1,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-03-05",
+      "description": "Trf to PPF 000418250149 BIL/ONL/000984292675/SIPG/FASTAG",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 4001.1,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-03-15",
+      "description": "SI/IT00101289688 UPI/zeptomarketplac/UPI/ICICI Bank LTD",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 3901.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-03-19",
+      "description": "/544406052856/ICI34e35f447d874258857cb3e239a9 8f48/ UPI/eversubindiapri/PayviaRazorpay/ICICI Bank",
+      "debit": 275.0,
+      "credit": null,
+      "balance": 3626.1,
+      "amount": -275.0
+    },
+    {
+      "txn_date": "2025-03-21",
+      "description": "LTD/508098367620/ICId5534c5f81ef487fb238246a9 26d3994/ UPI/q060264436@ybl/UPI/YES BANK",
+      "debit": 197.0,
+      "credit": null,
+      "balance": 3429.1,
+      "amount": -197.0
+    },
+    {
+      "txn_date": "2025-03-22",
+      "description": "LIMITE/544709933694/ICIfa06fa48a2004cbf9209cee 98fac2b56/ BIL/ONL/000987370069/SIPG/FASTAG",
+      "debit": 338.0,
+      "credit": null,
+      "balance": 3091.1,
+      "amount": -338.0
+    },
+    {
+      "txn_date": "2025-03-23",
+      "description": "SI/IT00101289688 UPI/Q960502278@ybl/Payment from Ph/YES BANK",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 2991.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-03-26",
+      "description": "LIMITE/199009858809/YBLa443e55a21a44c36b1030 ce03fcb6c1e/ UPI/paytm-33345433@/UPI/YES BANK",
+      "debit": 56.0,
+      "credit": null,
+      "balance": 2935.1,
+      "amount": -56.0
+    },
+    {
+      "txn_date": "2025-03-27",
+      "description": "LIMITE/508650311697/PYTM5032780226138307280 1XXXXXXXXXXX/ BIL/ONL/000988997038/SIPG/FASTAG",
+      "debit": 65.0,
+      "credit": null,
+      "balance": 2870.1,
+      "amount": -65.0
+    },
+    {
+      "txn_date": "2025-03-27",
+      "description": "SI/IT00101289688 UPI/Q960502278@ybl/Payment from Ph/YES BANK",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 2770.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-03-27",
+      "description": "LIMITE/639171471179/IBL9cd8c09d213c451596e9a b8bdcc6215e/ UPI/paytm-33345433@/UPI/YES BANK",
+      "debit": 28.0,
+      "credit": null,
+      "balance": 2742.1,
+      "amount": -28.0
+    },
+    {
+      "txn_date": "2025-03-28",
+      "description": "LIMITE/508734255802/PYTM5032880240754229454 1XXXXXXXXXXX/ BIL/ONL/000989774773/SIPG/FASTAG",
+      "debit": 42.0,
+      "credit": null,
+      "balance": 2700.1,
+      "amount": -42.0
+    },
+    {
+      "txn_date": "2025-03-29",
+      "description": "SI/IT00101289688",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 2600.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-03-29",
+      "description": "055101546288:Int.Pd:31-12-2024 to 28-03-2025 MMT/IMPS/508908352768/Inv/CHIRAG ANA/HDFC",
+      "debit": 46.0,
+      "credit": null,
+      "balance": 2646.1,
+      "amount": -46.0
+    },
+    {
+      "txn_date": "2025-03-30",
+      "description": "MOBILE BANKING Bank BIL/ONL/000990569933/SIPG/FASTAG",
+      "debit": 6000.0,
+      "credit": null,
+      "balance": 8646.1,
+      "amount": -6000.0
+    },
+    {
+      "txn_date": "2025-03-30",
+      "description": "SI/IT00101289688 BIL/ONL/000990573837/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 8546.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-03-30",
+      "description": "SI/IT00101289688 UPI/Q060264436@ybl/Payment from Ph/YES BANK",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 8446.1,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-03-30",
+      "description": "LIMITE/683983147971/IBL0e2383ef7c8747aeb31d15 5cadc19e3f/ UPI/9880010019@ybl/Payment from Ph/Kotak",
+      "debit": 515.0,
+      "credit": null,
+      "balance": 7931.1,
+      "amount": -515.0
+    },
+    {
+      "txn_date": "2025-04-02",
+      "description": "Mahindra/636142205840/IBL462653c23d374c88bae 9d4b54e717e5a/ Page 3 of 6 MR.CHIRAG ANAND UPI/RVSL9880010019@ybl/Payment from Ph/Kotak Mahindra",
+      "debit": 125.0,
+      "credit": null,
+      "balance": 7806.1,
+      "amount": -125.0
+    },
+    {
+      "txn_date": "2025-04-02",
+      "description": "/636142205840/IBL462653c23d374c88bae9d4b54e7 17 UPI/kunalkashyap16@/UPI/Kotak Mahindra",
+      "debit": 125.0,
+      "credit": null,
+      "balance": 7931.1,
+      "amount": -125.0
+    },
+    {
+      "txn_date": "2025-04-02",
+      "description": "/509284427575/ICId069b36d6d314d52b8c5e32bf4b 3b995/ UPI/Q239071883@ybl/Payment from Ph/YES BANK",
+      "debit": 125.0,
+      "credit": null,
+      "balance": 7806.1,
+      "amount": -125.0
+    },
+    {
+      "txn_date": "2025-04-03",
+      "description": "LIMITE/261571023127/IBL435250ed84ff40489907b1 4d8e8bbf9a/",
+      "debit": 70.0,
+      "credit": null,
+      "balance": 7736.1,
+      "amount": -70.0
+    },
+    {
+      "txn_date": "2025-04-05",
+      "description": "Trf to PPF 000418250149 UPI/kunalkashyap16@/UPI/Kotak Mahindra",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 2736.1,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-04-27",
+      "description": "/511775657066/AXIcc3da2eac1a54f56b91010e49b5 3ff90 UPI/spparimittradin/UPI/IDFC FIRST",
+      "debit": 108.0,
+      "credit": null,
+      "balance": 2844.1,
+      "amount": -108.0
+    },
+    {
+      "txn_date": "2025-04-27",
+      "description": "BANK/511748567812/SBI2f5b1144abca4af3a88d538 4af87d91e MMT/IMPS/511806325509/Inv/CHIRAG ANA/HDFC",
+      "debit": 108.0,
+      "credit": null,
+      "balance": 2952.1,
+      "amount": -108.0
+    },
+    {
+      "txn_date": "2025-04-28",
+      "description": "MOBILE BANKING Bank",
+      "debit": 10000.0,
+      "credit": null,
+      "balance": 12952.1,
+      "amount": -10000.0
+    },
+    {
+      "txn_date": "2025-04-28",
+      "description": "DCardfee4072APR25-MAR26+GST",
+      "debit": 824.82,
+      "credit": null,
+      "balance": 12127.28,
+      "amount": -824.82
+    },
+    {
+      "txn_date": "2025-05-05",
+      "description": "Trf to PPF 000418250149 UPI/prashant.en-1@o/UPI/AIRTEL",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 7127.28,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-05-07",
+      "description": "PAYMENTS/104424545935/HDF36be17034f024fe39 7ac2be70636b870 BIL/ONL/001008370398/SIPG/FASTAG",
+      "debit": 1700.0,
+      "credit": null,
+      "balance": 8827.28,
+      "amount": -1700.0
+    },
+    {
+      "txn_date": "2025-05-07",
+      "description": "SI/IT00101289688 BIL/ONL/001008396904/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 8727.28,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-05-07",
+      "description": "SI/IT00101289688 BIL/ONL/001009280005/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 8627.28,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-05-10",
+      "description": "SI/IT00101289688 BIL/ONL/001009297735/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 8527.28,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-05-10",
+      "description": "SI/IT00101289688 UPI/amazonpaygrocer/Request from Am/Amazon",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 8427.28,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-05-12",
+      "description": "RBL/513286407337/RBA0196c4b0f6d90cb4ce57daa e86be77c8/ UPI/ac6232694@okaxi/UPI/Kotak Mahindra",
+      "debit": 675.2,
+      "credit": null,
+      "balance": 7752.08,
+      "amount": -675.2
+    },
+    {
+      "txn_date": "2025-05-12",
+      "description": "/513259929033/ICI5cd3e07aea1f4a709fe72c58612b 0987/ UPI/amazonpaygrocer/Request from Am/AXIS",
+      "debit": 300.0,
+      "credit": null,
+      "balance": 7452.08,
+      "amount": -300.0
+    },
+    {
+      "txn_date": "2025-05-19",
+      "description": "BANK/513999681957/APL0196e66baa303c4c416e0 1789c7f2d33/ UPI/spparimittradin/UPI/IDFC FIRST",
+      "debit": 133.0,
+      "credit": null,
+      "balance": 7319.08,
+      "amount": -133.0
+    },
+    {
+      "txn_date": "2025-05-23",
+      "description": "BANK/550989010977/ICI6de15369d9ce4ff88bea334 9d1591fdd BIL/ONL/001015449729/SIPG/FASTAG",
+      "debit": 70.0,
+      "credit": null,
+      "balance": 7389.08,
+      "amount": -70.0
+    },
+    {
+      "txn_date": "2025-05-26",
+      "description": "SI/IT00101289688 UPI/amazonpaygrocer/Request from Am/AXIS",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 7289.08,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-05-28",
+      "description": "BANK/514818354482/APL019716bf0f355458a24bd9 45684be940/ BIL/ONL/001018700552/SIPG/FASTAG",
+      "debit": 106.0,
+      "credit": null,
+      "balance": 7183.08,
+      "amount": -106.0
+    },
+    {
+      "txn_date": "2025-06-01",
+      "description": "SI/IT00101289688",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 7083.08,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-06-05",
+      "description": "Trf to PPF 000418250149 UPI/katoch.swati53@/UPI/HDFC BANK",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 2083.08,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-06-09",
+      "description": "LTD/106178825230/HDF11bc5549b72c4ea08bd047 1471796277 UPI/prashant.gupta1/UPI/AIRTEL",
+      "debit": 260.0,
+      "credit": null,
+      "balance": 2343.08,
+      "amount": -260.0
+    },
+    {
+      "txn_date": "2025-06-11",
+      "description": "PAYMENTS/106294324279/HDF3fdd7c510dec4f338 2ebebc166f5478a UPI/paytm-33345433@/UPI/YES BANK",
+      "debit": 46.0,
+      "credit": null,
+      "balance": 2389.08,
+      "amount": -46.0
+    },
+    {
+      "txn_date": "2025-06-17",
+      "description": "LIMITE/516846350791/PYTM5061780225608177766 5XXXXXXXXXXX/ UPI/amazonpaybalanc/Request from Am/AXIS",
+      "debit": 50.0,
+      "credit": null,
+      "balance": 2339.08,
+      "amount": -50.0
+    },
+    {
+      "txn_date": "2025-06-22",
+      "description": "BANK/517371467930/APL01979899c6fe542696163e bc277b97fc/ UPI/spparimittradin/UPI/IDFC FIRST",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 2239.08,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-06-25",
+      "description": "BANK/517678283940/SBIa827b3b0906a443abf1b13 38d72cce38 Page 4 of 6 MR.CHIRAG ANAND UPI/shantanu.gera-1/UPI/HDFC BANK",
+      "debit": 85.0,
+      "credit": null,
+      "balance": 2324.08,
+      "amount": -85.0
+    },
+    {
+      "txn_date": "2025-06-26",
+      "description": "LTD/107095810654/HDFd66f603935ae4dc5b22b04b 17b4a529a UPI/iammani.officia/UPI/HDFC BANK",
+      "debit": 70.0,
+      "credit": null,
+      "balance": 2394.08,
+      "amount": -70.0
+    },
+    {
+      "txn_date": "2025-06-27",
+      "description": "LTD/107135551198/HDF4069db72f0604bea80df3a6 462982528 UPI/shantanu.gera-1/UPI/HDFC BANK",
+      "debit": 70.0,
+      "credit": null,
+      "balance": 2464.08,
+      "amount": -70.0
+    },
+    {
+      "txn_date": "2025-06-27",
+      "description": "LTD/107149998050/HDFaed8eb5c89834d6f88b92fc 26bd34ed4 UPI/AYUSH MANI/ayushmani1994-/2 games/HDFC",
+      "debit": 70.0,
+      "credit": null,
+      "balance": 2534.08,
+      "amount": -70.0
+    },
+    {
+      "txn_date": "2025-06-27",
+      "description": "BANK/107154007606/HDFca448bccba864b079d5e8 539c5d3069d MMT/IMPS/518020395564/Inv/CHIRAG ANA/HDFC",
+      "debit": 165.0,
+      "credit": null,
+      "balance": 2699.08,
+      "amount": -165.0
+    },
+    {
+      "txn_date": "2025-06-29",
+      "description": "MOBILE BANKING Bank",
+      "debit": 10000.0,
+      "credit": null,
+      "balance": 12699.08,
+      "amount": -10000.0
+    },
+    {
+      "txn_date": "2025-06-30",
+      "description": "055101546288:Int.Pd:29-03-2025 to 29-06-2025 UPI/shantanu.gera-1/UPI/HDFC BANK",
+      "debit": 38.0,
+      "credit": null,
+      "balance": 12737.08,
+      "amount": -38.0
+    },
+    {
+      "txn_date": "2025-07-01",
+      "description": "LTD/107368708995/HDF8a85f7c15e9f41459c0acae3 72c6b744 UPI/amazonpaygrocer/Request from Am/AXIS",
+      "debit": 70.0,
+      "credit": null,
+      "balance": 12807.08,
+      "amount": -70.0
+    },
+    {
+      "txn_date": "2025-07-01",
+      "description": "BANK/518290454089/APL0197c68e8f81f52c97e347 b55490555b/",
+      "debit": 139.0,
+      "credit": null,
+      "balance": 12668.08,
+      "amount": -139.0
+    },
+    {
+      "txn_date": "2025-07-05",
+      "description": "Trf to PPF 000418250149 UPI/PRASHANT G/prashant.gupta/UPI/AIRTEL",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 7668.08,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-07-08",
+      "description": "PAY/107756157048/HDF9863c72c85f744d5bb33708 9d29e2ed9 UPI/MINT SUPER/q547439145@ybl/UPI/YES BANK",
+      "debit": 1065.0,
+      "credit": null,
+      "balance": 8733.08,
+      "amount": -1065.0
+    },
+    {
+      "txn_date": "2025-07-12",
+      "description": "L/555953637094/ICI255da3bb9c614d02ae7df3385ae c1c23/ UPI/RMEEX PHAR/paytmqr5woemt@/UPI/YES BANK",
+      "debit": 240.0,
+      "credit": null,
+      "balance": 8493.08,
+      "amount": -240.0
+    },
+    {
+      "txn_date": "2025-07-12",
+      "description": "L/555986949991/ICI108252e674f348c9a30f3931ba1 78dd4/ MMT/IMPS/519721376486/Inv/CHIRAG ANA/HDFC",
+      "debit": 120.0,
+      "credit": null,
+      "balance": 8373.08,
+      "amount": -120.0
+    },
+    {
+      "txn_date": "2025-07-16",
+      "description": "MOBILE BANKING Bank UPI/Axis/amazonupi@apl/Request fr/AXIS",
+      "debit": 3000.0,
+      "credit": null,
+      "balance": 11373.08,
+      "amount": -3000.0
+    },
+    {
+      "txn_date": "2025-07-16",
+      "description": "BANK/519726768979/APL01981401a7aebb9462b52 0eef254b9cc/",
+      "debit": 2204.0,
+      "credit": null,
+      "balance": 9169.08,
+      "amount": -2204.0
+    },
+    {
+      "txn_date": "2025-08-05",
+      "description": "Trf to PPF 000418250149 UPI/SHWETA SHI/shweta.kariapp/Payment fr/Kotak",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 4169.08,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-08-22",
+      "description": "Mahi/703066413014/YBL8bf7ba02f4e3478c9fbb8b7 9f70660b5 UPI/VARUN KUMA/9199591620@axl/UPI/BANDHAN",
+      "debit": 1490.0,
+      "credit": null,
+      "balance": 5659.08,
+      "amount": -1490.0
+    },
+    {
+      "txn_date": "2025-08-23",
+      "description": "BA/560142407270/ICIea04be00d1264a8e99dfe0555 9a57fca/ UPI/CHIRAG/neokred.7356-9/UPI/EQUITAS",
+      "debit": 700.0,
+      "credit": null,
+      "balance": 4959.08,
+      "amount": -700.0
+    },
+    {
+      "txn_date": "2025-08-23",
+      "description": "SM/560174655623/ICI77bba8b213a9450386c83fec2 692be56/ BIL/ONL/001067298384/SIPG/FASTAG",
+      "debit": 1000.0,
+      "credit": null,
+      "balance": 3959.08,
+      "amount": -1000.0
+    },
+    {
+      "txn_date": "2025-08-27",
+      "description": "SI/IT00101289688 BIL/ONL/001068595349/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 3859.08,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-08-30",
+      "description": "SI/IT00101289688 BIL/ONL/001069126928/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 3759.08,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-08-31",
+      "description": "SI/IT00101289688 UPI/CAPITALFLO/amznlpa-nuqcor/Request fr/AXIS",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 3659.08,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-08-31",
+      "description": "BANK/524324121756/APL019900888d980b8050f060 0c7f035fca/ MMT/IMPS/524406967394/IMPS transactio/CHIRAG",
+      "debit": 969.5,
+      "credit": null,
+      "balance": 2689.58,
+      "amount": -969.5
+    },
+    {
+      "txn_date": "2025-09-01",
+      "description": "MOBILE BANKING ANA/HDFC Bank",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 7689.58,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-09-04",
+      "description": "Trf to PPF 000418250149 BIL/ONL/001075080274/SIPG/FASTAG",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 2689.58,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-09-06",
+      "description": "SI/IT00101289688 UPI/ABHISHEK P/abhishek.prasa/UPI/ICICI",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 2589.58,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-09-07",
+      "description": "Bank/561667457567/ICI92c6ac7960cb4173b8eb0e2 24c2249d3/ MMT/IMPS/525011972347/IMPS transactio/CHIRAG",
+      "debit": 2500.0,
+      "credit": null,
+      "balance": 89.58,
+      "amount": -2500.0
+    },
+    {
+      "txn_date": "2025-09-07",
+      "description": "MOBILE BANKING ANA/HDFC Bank Page 5 of 6 MR.CHIRAG ANAND UPI/CHIRAG/neokred.7356-9/UPI/EQUITAS",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 5089.58,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-09-17",
+      "description": "SM/526082986455/ICI2273dc8e336343c69858d005 b0924e74/",
+      "debit": 1000.0,
+      "credit": null,
+      "balance": 4089.58,
+      "amount": -1000.0
+    },
+    {
+      "txn_date": "2025-09-30",
+      "description": "055101546288:Int.Pd:30-06-2025 to 29-09-2025 UPI/Amazon Pay/amazonpaybalan/Request fr/AXIS",
+      "debit": 40.0,
+      "credit": null,
+      "balance": 4129.58,
+      "amount": -40.0
+    },
+    {
+      "txn_date": "2025-10-12",
+      "description": "BANK/528510298628/APL0199d889cd7743f417a6e3 320448d59a/ BIL/ONL/001099388268/SIPG/FASTAG",
+      "debit": 1571.0,
+      "credit": null,
+      "balance": 2558.58,
+      "amount": -1571.0
+    },
+    {
+      "txn_date": "2025-10-22",
+      "description": "SI/IT00101289688 MMT/IMPS/530506914125/IMPS transactio/CHIRAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 2458.58,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-11-01",
+      "description": "MOBILE BANKING ANA/HDFC Bank BIL/ONL/001103732472/SIPG/FASTAG",
+      "debit": 10000.0,
+      "credit": null,
+      "balance": 12458.58,
+      "amount": -10000.0
+    },
+    {
+      "txn_date": "2025-11-01",
+      "description": "SI/IT00101289688",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 12358.58,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-11-05",
+      "description": "Trf to PPF 000418250149 BIL/ONL/001116155860/SIPG/FASTAG",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 7358.58,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-11-22",
+      "description": "SI/IT00101289688 MMT/IMPS/533123975086/IMPS transactio/CHIRAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 7258.58,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-11-27",
+      "description": "MOBILE BANKING ANA/HDFC Bank UPI/RITU ANAND/anand.ritu1962/UPI/HDFC",
+      "debit": 10000.0,
+      "credit": null,
+      "balance": 17258.58,
+      "amount": -10000.0
+    },
+    {
+      "txn_date": "2025-11-28",
+      "description": "BANK/114828057187/HDF176004164c4f4df0b0baf1 28f3cd649c",
+      "debit": 1100.0,
+      "credit": null,
+      "balance": 18358.58,
+      "amount": -1100.0
+    },
+    {
+      "txn_date": "2025-12-05",
+      "description": "Trf to PPF 000418250149 BIL/ONL/001130722791/SIPG/FASTAG",
+      "debit": 5000.0,
+      "credit": null,
+      "balance": 13358.58,
+      "amount": -5000.0
+    },
+    {
+      "txn_date": "2025-12-17",
+      "description": "SI/IT00101289688 BIL/ONL/001130913210/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 13258.58,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-12-18",
+      "description": "SI/IT00101289688 BIL/ONL/001131341293/SIPG/FASTAG",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 13158.58,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-12-19",
+      "description": "SI/IT00101289688",
+      "debit": 100.0,
+      "credit": null,
+      "balance": 13058.58,
+      "amount": -100.0
+    },
+    {
+      "txn_date": "2025-12-31",
+      "description": "055101546288:Int.Pd:30-09-2025 to 30-12-2025 TOTAL 76,781.00 73,515.52 13,113.58 Account Related Other Information ACCOUNT TYPE ACCOUNT NUMBER MICR CODE IFSC CODE NAME OF NOMINEE Current 055105005369 560229032 ICIC0000551 - Savings 055101546288 560229032 ICIC0000551 - Nominee name is displayed only on specific consent of customer. Page 6 of 6 MR.CHIRAG ANAND Sincerely, Team ICICI Bank. This is a system-generated statement. Hence, it does not require any signature. Legends for transactions in your account statement VAT/MAT/NFS - Cash Withdrawal at other bank's ATM INF - Internet funds transfer in Linked accounts EBA - Transaction at ICICIDirect BIL - Internet bill payment or Funds transfer to third party VPS/IPS - Debit card transaction TOP - Mobile Recharge RTGS - Real Time Gross Settlement (Instant Transfer of Rs 2 Lakh and up to Rs 10 Lakh) NEFT - National Electronic Fund Transfer (Up to Rs 10 Lakh) \u2022 **Mode is available only for transaction done after August 6, 2013. \u2022 As per prevailing guidelines of the Income tax Act, 1961 if a valid PAN is not provided by the \u2022In absence of valid PAN, Form 15G / 15H shall not be treated as valid and tax will be deducted. Customer then tax shall be deducted at the prevailing rate or 20%, whichever is higher. \u2022In case your PAN is not updated in our record, please visit the nearest branch and provide a copy \u2022As per guidelines issued by CBDT on May 13, 2011, Form 16A (TDS Certificates) will be generated of the PAN card along with the original PAN card for verification. through the Income tax website for which the PAN of the customer needs to be necessarily updated \u2022The address of the customer in Form 16A will be the last updated address in the data base of the in Bank's record. Income tax department. REGD ADDRESS: \u201cLANDMARK\u201d, RACE COURSE CIRCLE, VADODARA - 390 007, INDIA (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)www.icicibank.com This is an authenticated intimation/statement. (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)Category of service: Banking & Financial Services. Customers are requested to immediately notify the Bank of any discrepancy in the statement (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)Registration No. MIV/ST/Bank & Finc/4. MHW1-WBG-M-05-Mar-12/148405000053 - 525322040/207/207 - Utility - 1 of 1 (cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)(cid:9)PAN Based STC No. AAACI1195HSST001.",
+      "debit": 55.0,
+      "credit": null,
+      "balance": 13113.58,
+      "amount": -55.0
+    }
+  ]
+}

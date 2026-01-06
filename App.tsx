@@ -4,8 +4,11 @@ import { ChatArea } from './components/ChatArea';
 import { AudioPlayer } from './components/AudioPlayer';
 import { MindMapView } from './components/MindMapView';
 import { AppState, Source, ChatMessage, ViewType } from './types';
-import { streamChatResponse, generateAudioOverview } from './services/geminiService';
-import { BookOpen } from 'lucide-react';
+import { streamChatResponse, generateAudioOverview } from './services/geminiservice_new';
+import { BookOpen, LogOut, ChevronRight } from 'lucide-react';
+import { Login } from './components/Login';
+import { RepoSelection } from './components/RepoSelection';
+import { fetchDocuments, chatWithBackend } from './services/api';
 
 const App: React.FC = () => {
   const [activeView, setActiveView] = useState<ViewType>('chat');
@@ -22,18 +25,66 @@ const App: React.FC = () => {
     }
   });
 
-  const handleAddSource = (source: Source) => {
-    setState(prev => ({
-      ...prev,
-      sources: [...prev.sources, source]
-    }));
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [selectedRepo, setSelectedRepo] = useState<string | null>(null);
+  const [availableDocuments, setAvailableDocuments] = useState<{ id: string, title: string }[]>([]);
+  const [selectedDocIds, setSelectedDocIds] = useState<Set<string>>(new Set());
+
+  // Fetch documents when repo changes
+  useEffect(() => {
+    if (selectedRepo) {
+      loadDocuments(selectedRepo);
+    }
+  }, [selectedRepo]);
+
+  const loadDocuments = async (repo: string) => {
+    try {
+      const docs = await fetchDocuments(repo);
+      setAvailableDocuments(docs);
+      // Select all by default? Or none? Let's select all for convenience
+      setSelectedDocIds(new Set(docs.map((d: any) => d.id)));
+
+      // Update state.sources to reflect these documents so components know there are sources
+      const newSources: Source[] = docs.map((d: any) => ({
+        id: d.id,
+        title: d.title,
+        content: "(Content managed by backend)",
+        type: 'file',
+        color: 'border-slate-300' // Default color
+      }));
+
+      setState(prev => ({ ...prev, sources: newSources }));
+
+    } catch (e) {
+      console.error("Failed to load documents", e);
+    }
   };
 
-  const handleRemoveSource = (id: string) => {
-    setState(prev => ({
-      ...prev,
-      sources: prev.sources.filter(s => s.id !== id)
-    }));
+  const handleLogin = (username: string) => {
+    setIsLoggedIn(true);
+  };
+
+  const handleSelectRepo = (repo: string) => {
+    setSelectedRepo(repo);
+  };
+
+  const handleLogout = () => {
+    setIsLoggedIn(false);
+    setSelectedRepo(null);
+  };
+
+  const handleAddSource = (source: Source) => {
+    // When a file is uploaded (SourceManager adds it), we should reload the document list
+    if (selectedRepo) loadDocuments(selectedRepo);
+  };
+
+  const handleToggleDocument = (id: string) => {
+    setSelectedDocIds(prev => {
+      const newSet = new Set(prev);
+      if (newSet.has(id)) newSet.delete(id);
+      else newSet.add(id);
+      return newSet;
+    });
   };
 
   const handleSendMessage = async (text: string) => {
@@ -55,38 +106,38 @@ const App: React.FC = () => {
         parts: [{ text: m.text }]
       }));
 
-      let fullResponse = "";
+      // Placeholder
       const botMessageId = crypto.randomUUID();
-
-      // Add placeholder bot message
       setState(prev => ({
-          ...prev,
-          messages: [...prev.messages, { id: botMessageId, role: 'model', text: '' }]
+        ...prev,
+        messages: [...prev.messages, { id: botMessageId, role: 'model', text: '' }]
       }));
 
-      await streamChatResponse(
-        state.sources, 
-        history, 
-        text, 
-        (chunk) => {
-          fullResponse += chunk;
-          setState(prev => ({
-            ...prev,
-            messages: prev.messages.map(m => 
-              m.id === botMessageId ? { ...m, text: fullResponse } : m
-            )
-          }));
-        }
-      );
+      if (selectedRepo) {
+        const response = await chatWithBackend(
+          text,
+          selectedRepo,
+          history,
+          Array.from(selectedDocIds)
+        );
+
+        setState(prev => ({
+          ...prev,
+          messages: prev.messages.map(m =>
+            m.id === botMessageId ? { ...m, text: response.answer, reasoning: response.reasoning } : m
+          )
+        }));
+      }
+
     } catch (error) {
       console.error(error);
       const errorMessage: ChatMessage = {
         id: crypto.randomUUID(),
         role: 'model',
-        text: "Sorry, I encountered an error while processing your request. Please ensure your API Key is valid and try again.",
+        text: "Sorry, I encountered an error while processing your request.",
         isError: true
       };
-       setState(prev => ({
+      setState(prev => ({
         ...prev,
         messages: [...prev.messages.filter(m => m.text !== ''), errorMessage]
       }));
@@ -126,55 +177,83 @@ const App: React.FC = () => {
     }
   };
 
+  if (!isLoggedIn) {
+    return <Login onLogin={handleLogin} />;
+  }
+
+  if (!selectedRepo) {
+    return <RepoSelection onSelect={handleSelectRepo} />;
+  }
+
   return (
     <div className="flex flex-col h-screen text-slate-800">
-        {/* Header */}
-        <header className="h-16 bg-white border-b border-slate-200 flex items-center px-6 shrink-0 z-10 shadow-sm">
-            <div className="flex items-center gap-2 text-primary">
-                <div className="p-2 bg-indigo-50 rounded-lg">
-                    <BookOpen size={20} />
-                </div>
-                <h1 className="text-xl font-bold tracking-tight text-slate-900">NoteMinds</h1>
-            </div>
-            <div className="ml-auto flex items-center gap-4">
-                <span className="text-xs font-medium px-2 py-1 bg-green-100 text-green-700 rounded border border-green-200">Gemini 2.5 Flash</span>
-            </div>
-        </header>
+      {/* Header */}
+      <header className="h-16 bg-white border-b border-slate-200 flex items-center px-6 shrink-0 z-10 shadow-sm">
+        <div className="flex items-center gap-2 text-primary">
+          <div className="p-2 bg-indigo-50 rounded-lg">
+            <BookOpen size={20} />
+          </div>
+          <h1 className="text-xl font-bold tracking-tight text-slate-900">NoteMinds</h1>
+        </div>
 
-        {/* Main Content */}
-        <main className="flex-1 flex overflow-hidden">
-            <SourceManager 
-                sources={state.sources}
-                onAddSource={handleAddSource}
-                onRemoveSource={handleRemoveSource}
-                activeView={activeView}
-                onViewChange={setActiveView}
+        <div className="ml-8 flex items-center gap-3 text-slate-400">
+          <ChevronRight size={16} />
+          <div className="flex items-center gap-2 px-3 py-1.5 bg-slate-50 border border-slate-100 rounded-full">
+            <div className="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></div>
+            <span className="text-sm font-semibold text-slate-700 capitalize">{selectedRepo}</span>
+          </div>
+        </div>
+
+        <div className="ml-auto flex items-center gap-4">
+          <button
+            onClick={handleLogout}
+            className="flex items-center gap-2 px-3 py-1.5 text-slate-500 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors text-sm font-medium"
+          >
+            <LogOut size={16} />
+            <span>Logout</span>
+          </button>
+        </div>
+      </header>
+
+      {/* Main Content */}
+      <main className="flex-1 flex overflow-hidden">
+        <SourceManager
+          sources={state.sources}
+          backendDocuments={availableDocuments}
+          selectedDocIds={selectedDocIds}
+          onToggleDocument={handleToggleDocument}
+          onAddSource={handleAddSource}
+          onRemoveSource={() => { }}
+          activeView={activeView}
+          onViewChange={setActiveView}
+          onSendMessage={handleSendMessage}
+          buId={selectedRepo}
+        />
+
+        <div className="flex-1 flex flex-col relative bg-white overflow-hidden">
+          {activeView === 'chat' ? (
+            <ChatArea
+              messages={state.messages}
+              sources={state.sources}
+              onSendMessage={handleSendMessage}
+              isLoading={state.isChatLoading}
+              headerComponent={
+                state.sources.length > 0 ? (
+                  <AudioPlayer
+                    audioUrl={state.audioState.audioUrl}
+                    isLoading={state.audioState.isLoading}
+                    transcript={state.audioState.transcript}
+                    onGenerate={handleGenerateAudio}
+                    hasSources={state.sources.length > 0}
+                  />
+                ) : undefined
+              }
             />
-            
-            <div className="flex-1 flex flex-col relative bg-white overflow-hidden">
-                {activeView === 'chat' ? (
-                    <ChatArea 
-                        messages={state.messages}
-                        sources={state.sources}
-                        onSendMessage={handleSendMessage}
-                        isLoading={state.isChatLoading}
-                        headerComponent={
-                            state.sources.length > 0 ? (
-                                <AudioPlayer 
-                                    audioUrl={state.audioState.audioUrl}
-                                    isLoading={state.audioState.isLoading}
-                                    transcript={state.audioState.transcript}
-                                    onGenerate={handleGenerateAudio}
-                                    hasSources={state.sources.length > 0}
-                                />
-                            ) : undefined
-                        }
-                    />
-                ) : (
-                  <MindMapView sources={state.sources} />
-                )}
-            </div>
-        </main>
+          ) : (
+            <MindMapView sources={state.sources} buId={selectedRepo} />
+          )}
+        </div>
+      </main>
     </div>
   );
 };

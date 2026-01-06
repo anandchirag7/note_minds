@@ -11,6 +11,7 @@ export interface ChatMessage {
   role: 'user' | 'model';
   text: string;
   isError?: boolean;
+  reasoning?: string;
 }
 
 export interface AudioState {

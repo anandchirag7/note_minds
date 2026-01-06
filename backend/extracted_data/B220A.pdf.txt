@@ -1,0 +1,367 @@
+--- Extracted Data for B220A.pdf ---
+
+[PAGE 1]
+Green
+
+B220/A - B260/A
+
+2.0A SURFACE MOUNT SCHOTTKY BARRIER RECTIFIER
+
+Features
+
+Mechanical Data
+
+Guard Ring Die Construction for Transient Protection     Ideally Suited for Automated Assembly Low Power-Loss, High Efficiency Surge Overload Rating to 50A Peak For Use in Low-Voltage, High-Frequency Inverters, Free-Wheeling, and Polarity Protection Application High-Temperature Soldering: +260°C/10 Second at Terminal  Lead-Free Finish; RoHS Compliant (Notes 1 & 2)   Halogen and Antimony Free. “Green” Device (Note 3)  Qualified to AEC-Q101 Standards for High Reliability
+
+
+
+Case: SMA/SMB Case Material: Molded Plastic. UL Flammability Classification Rating 94V-0
+
+Moisture Sensitivity: Level 1 per J-STD-020 
+
+Terminals: Lead Free Plating (Matte Tin Finish). Solderable per MIL-STD-202, Method 208  Polarity: Cathode Band or Cathode Notch  Weight: SMA 0.064 grams (Approximate) SMB 0.093 grams (Approximate)
+
+SMA/SMB
+
+Top View
+
+Bottom View
+
+Ordering Information (Note 4)
+
+Part Number B2xxA-13-F B2xx-13-F B250Q-13 B240AQ-13-F B240Q-13-F
+
+Qualification Standard Standard Automotive Automotive Automotive
+
+Case SMA SMB SMB SMA SMB
+
+Packaging 5,000/Tape & Reel 3,000/Tape & Reel 3,000/Tape & Reel 5,000/Tape & Reel 3,000/Tape & Reel
+
+x = Device type, e.g. B260A-13-F (SMA package); B240-13-F (SMB package).
+
+Notes:
+
+1. EU Directive 2002/95/EC (RoHS) & 2011/65/EU (RoHS 2) compliant. All applicable RoHS exemptions applied. 2. See http://www.diodes.com/quality/lead_free.html for more information about Diodes Incorporated’s definitions of Halogen- and Antimony-free, "Green" and Lead-free. 3. Halogen- and Antimony-free "Green” products are defined as those which contain <900ppm bromine, <900ppm chlorine (<1500ppm total Br + Cl) and <1000ppm antimony compounds. 4. For packaging details, go to our website at http://www.diodes.com/products/packages.html. 5. Automotive products are AEC-Q101 qualified and are PPAP capable. Automotive, AEC-Q101 and standard products are electrically and thermally the same, except where specified. For more information, please refer to http://www.diodes.com/quality/product_compliance_definitions/.
+
+Marking Information
+
+B2X0A = Product type marking code, ex: B220A (SMA package) B2X0 = Product type marking code, ex: B230 (SMB package) = Manufacturers’ code marking YWW = Date code marking Y = Last digit of year (ex: 5 for 2015) WW = Week code (01 to 53)
+
+B220/A - B260/A Document number: DS13004 Rev. 22 - 2
+
+1 of 5 www.diodes.com
+
+July 2015 © Diodes Incorporated
+
+
+
+----------------------------------------
+
+[PAGE 2]
+B220/A - B260/A
+
+Maximum Ratings (@TA = +25°C, unless otherwise specified.)
+
+Single phase, half wave, 60Hz, resistive or inductive load. For capacitance load, derate current by 20%.
+
+Characteristic
+
+Symbol B220/A B230/A B240/A B250/A B260/A
+
+Unit
+
+Peak Repetitive Reverse Voltage Working Peak Reverse Voltage DC Blocking Voltage
+
+VRRM VRWM VR
+
+20
+
+30
+
+40
+
+50
+
+60
+
+V
+
+RMS Reverse Voltage
+
+VR(RMS)
+
+14
+
+21
+
+28
+
+35
+
+42
+
+V
+
+Average Rectified Output Current
+
+IO
+
+2.0
+
+A
+
+Non-Repetitive Peak Forward Surge Current, 8.3ms Single Half Sine-Wave Superimposed on Rated Load
+
+IFSM
+
+50
+
+A
+
+Thermal Characteristics
+
+Characteristic
+
+Symbol
+
+Value
+
+Unit
+
+Typical Thermal Resistance, Junction to Lead
+
+SMA SMB
+
+RθJL
+
+25 20
+
+°C/W
+
+Operating and Storage Temperature Range
+
+TJ, TSTG
+
+65 to +150
+
+°C
+
+Electrical Characteristics (@TA = +25°C, unless otherwise specified.)
+
+Characteristic
+
+Symbol Min
+
+Typ
+
+Max
+
+Unit
+
+Test Condition
+
+Forward Voltage Drop
+
+B220/A, B230/A, B240/A B250/A, B260/A
+
+VF
+
+—
+
+—
+
+0.50 0.70
+
+V
+
+IF = 2.0A, TA = +25°C
+
+Leakage Current (Note 6)
+
+IR
+
+—
+
+—
+
+0.5 20
+
+mA
+
+@ Rated VR, TA = +25°C @ Rated VR, TA = +100°C
+
+Total Capacitance
+
+CT
+
+—
+
+—
+
+200
+
+pF
+
+VR = 40V, f = 1MHz
+
+Note:
+
+6. Short duration pulse test used to minimize self-heating effect.
+
+B220/A - B260/A Document number: DS13004 Rev. 22 - 2
+
+2 of 5 www.diodes.com
+
+July 2015 © Diodes Incorporated
+
+
+
+----------------------------------------
+
+[PAGE 3]
+B220/A - B260/A
+
+0.010.11.01000.20.40.60.81.0I, INSTANTANEOUS FORWARD CURRENT (A)FV, INSTANTANEOUS FORWARD VOLTAGE (V)Fig. 1 Typical Forward CharacteristicsF
+
+100101.00.10.010.001
+
+020406080100120140I, INSTANTANEOUS REVERSE CURRENT (mA)RPERCENT OF RATED PEAK REVERSE VOLTAGE (%)Fig. 2 Typical Reverse Characteristics
+
+101001,0000.1110100C, TOTAL CAPACITANCE (pF)TV, DC REVERSE VOLTAGE (V)Fig. 3 Total Capacitance vs. Reverse VoltageR
+
+1.52.02.5
+
+00.51.0255075100125150I, AVERAGE FORWARD CURRENT (A)F(AV)T, TERMINAL TEMPERATURE (ºC)Fig. 4 Forward Current Derating CurveT
+
+0
+
+Note 690
+
+20304050161284242032283640T, DERATED AMBIENT TEMPERATURE (°C)AV, DC REVERSE VOLTAGE (V)Fig. 5 Operating Temperature Derating (B240)R
+
+607080120130100110150140160
+
+Note 7
+
+01020304050110100I, PEAK FORWARD SURGE CURRENT (A)FSMNUMBER OF CYCLES AT 60 HzFig. 6 Max Non-Repetitive Peak Forward Surge Current
+
+Note:
+
+7. Device mounted on FR-4 PC board with minimum recommended pad layout pattern as per http://www.diodes.com.
+
+B220/A - B260/A Document number: DS13004 Rev. 22 - 2
+
+3 of 5 www.diodes.com
+
+July 2015 © Diodes Incorporated
+
+
+
+----------------------------------------
+
+[PAGE 4]
+Package Outline Dimensions Please see AP02002 at http://www.diodes.com/datasheets/ap02002.pdf for the latest version.
+
+SMA/SMB
+
+DGH
+
+B
+
+E
+
+C
+
+J
+
+A
+
+SMA Dim Min Max 2.92 2.29 4.60 4.00 1.63 1.27 0.31 0.15 5.59 4.80 0.20 0.05 0.76 1.52 2.30 2.01 All Dimensions in mm
+
+A B C D E G H J
+
+Suggested Pad Layout Please see AP02001 at http://www.diodes.com/datasheets/ap02001.pdf for the latest version.
+
+SMA/SMB
+
+G
+
+C
+
+Y
+
+X
+
+X1
+
+SMA Dimensions Value (in mm)
+
+C G X X1 Y
+
+4.00 1.50 2.50 6.50 1.70
+
+B220/A - B260/A Document number: DS13004 Rev. 22 - 2
+
+4 of 5 www.diodes.com
+
+B220/A - B260/A
+
+SMB Dim Min Max 3.94 3.30 4.57 4.06 2.21 1.96 0.31 0.15 5.59 5.00 0.20 0.05 0.76 1.52 2.50 2.00 All Dimensions in mm
+
+A B C D E G H J
+
+SMB Dimensions Value (in mm)
+
+C G X X1 Y
+
+4.30 1.80 2.50 6.80 2.30
+
+July 2015 © Diodes Incorporated
+
+
+
+----------------------------------------
+
+[PAGE 5]
+B220/A - B260/A
+
+IMPORTANT NOTICE
+
+DIODES INCORPORATED MAKES NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, WITH REGARDS TO THIS DOCUMENT, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE (AND THEIR EQUIVALENTS UNDER THE LAWS OF ANY JURISDICTION).
+
+Diodes Incorporated and its subsidiaries reserve the right to make modifications, enhancements, improvements, corrections or other changes without further notice to this document and any product described herein. Diodes Incorporated does not assume any liability arising out of the application or use of this document or any product described herein; neither does Diodes Incorporated convey any license under its patent or trademark rights, nor the rights of others. Any Customer or user of this document or products described herein in such applications shall assume all risks of such use and will agree to hold Diodes Incorporated and all the companies whose products are represented on Diodes Incorporated website, harmless against all damages.
+
+Diodes Incorporated does not warrant or accept any liability whatsoever in respect of any products purchased through unauthorized sales channel. Should Customers purchase or use Diodes Incorporated products for any unintended or unauthorized application, Customers shall indemnify and hold Diodes Incorporated and its representatives harmless against all claims, damages, expenses, and attorney fees arising out of, directly or indirectly, any claim of personal injury or death associated with such unintended or unauthorized application.
+
+Products described herein may be covered by one or more United States, international or foreign patents pending. Product names and markings noted herein may also be covered by one or more United States, international or foreign trademarks.
+
+This document is written in English but may be translated into multiple languages for reference. Only the English version of this document is the final and determinative format released by Diodes Incorporated.
+
+LIFE SUPPORT
+
+Diodes Incorporated products are specifically not authorized for use as critical components in life support devices or systems without the express written approval of the Chief Executive Officer of Diodes Incorporated. As used herein:
+
+A. Life support devices or systems are devices or systems which:
+
+1. are intended to implant into the body, or
+
+2. support or sustain life and whose failure to perform when properly used in accordance with instructions for use provided in the labeling can be reasonably expected to result in significant injury to the user.
+
+B. A critical component is any component in a life support device or system whose failure to perform can be reasonably expected to cause the failure of the life support device or to affect its safety or effectiveness.
+
+Customers represent that they have all necessary expertise in the safety and regulatory ramifications of their life support devices or systems, and acknowledge and agree that they are solely responsible for all legal, regulatory and safety-related requirements concerning their products and any use of Diodes Incorporated products in such safety-critical, life support devices or systems, notwithstanding any devices- or systems-related information or support that may be provided by Diodes Incorporated. Further, Customers must fully indemnify Diodes Incorporated and its representatives against any damages arising out of the use of Diodes Incorporated products in such safety-critical, life support devices or systems.
+
+Copyright © 2015, Diodes Incorporated
+
+www.diodes.com
+
+B220/A - B260/A Document number: DS13004 Rev. 22 - 2
+
+5 of 5 www.diodes.com
+
+July 2015 © Diodes Incorporated
+
+
+
+----------------------------------------
+
