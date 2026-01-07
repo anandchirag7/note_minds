@@ -98,13 +98,21 @@ splitter = RecursiveCharacterTextSplitter(
 # 🧠 PROMPTS
 # =========================================================
 
+import re
+
+# ... existing code ...
+
 ENTITY_PROMPT = """
-Extract entities and relationships.
-Return strict JSON:
+Extract entities and relationships from the text below.
+Return ONLY valid, parseable JSON. 
+Do not include markdown formatting (like ```json), explanations, or conversational filler.
+
+Format:
 {{
   "entities": [{{"type": "...", "name": "..."}}],
   "relations": [{{"source": "...", "relation": "...", "target": "..."}}]
 }}
+
 Text:
 {chunk}
 """
@@ -382,16 +390,14 @@ async def process_chunk(
         ENTITY_PROMPT.format(chunk=chunk)
     )
     # Clean potential markdown
+    # Clean potential markdown and extract JSON
     cleaned_raw = entity_raw.strip()
-    if cleaned_raw.startswith("```"):
-        # Remove opening backticks and optional language identifier
-        cleaned_raw = cleaned_raw.split("\n", 1)[-1]
-        # Remove closing backticks
-        if cleaned_raw.endswith("```"):
-            cleaned_raw = cleaned_raw[:-3]
     
-    cleaned_raw = cleaned_raw.strip()
-            
+    # improved regex extraction
+    json_match = re.search(r'\{.*\}', cleaned_raw, re.DOTALL)
+    if json_match:
+        cleaned_raw = json_match.group(0)
+    
     try:
         entity_json = json.loads(cleaned_raw)
     except Exception as e:
@@ -502,9 +508,15 @@ async def generate_document_summary(llm, full_text: str, doc_id: str):
     result = await llm.infer(
         GLOBAL_SUMMARY_PROMPT.format(content=full_text[:10000]) # truncating for safety
     )
+    # extract json
+    json_match = re.search(r'\{.*\}', result, re.DOTALL)
+    if json_match:
+        result = json_match.group(0)
+
     try:
         summary = json.loads(result)
-    except:
+    except Exception as e:
+         log.error(f"Failed to parse Global Summary JSON: {e}")
          return
 
     driver = neo4j_client.driver

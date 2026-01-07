@@ -1,0 +1,51 @@
+{
+  "nodes": {
+    "Chunk": {
+      "properties": {
+        "text": "string",
+        "n_tokens": "integer",
+        "embedding": "list"
+      }
+    },
+    "Document": {
+      "properties": {
+        "title": "string",
+        "file_path": "string",
+        "created_at": "datetime"
+      }
+    },
+    "Page": {
+      "properties": {
+        "number": "integer",
+        "text": "string"
+      }
+    }
+  },
+  "relationships": {
+    "CONTAINS": {
+      "from": [
+        "Document"
+      ],
+      "to": [
+        "Page"
+      ]
+    },
+    "HAS_CHUNK": {
+      "from": [
+        "Page"
+      ],
+      "to": [
+        "Chunk"
+      ]
+    },
+    "NEXT": {
+      "from": [
+        "Chunk"
+      ],
+      "to": [
+        "Chunk"
+      ]
+    }
+  },
+  "alias_map": {}
+}

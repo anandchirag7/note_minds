@@ -87,7 +87,7 @@ const App: React.FC = () => {
     });
   };
 
-  const handleSendMessage = async (text: string) => {
+  const handleSendMessage = async (text: string, style: string = 'medium') => {
     const userMessage: ChatMessage = {
       id: crypto.randomUUID(),
       role: 'user',
@@ -118,7 +118,8 @@ const App: React.FC = () => {
           text,
           selectedRepo,
           history,
-          Array.from(selectedDocIds)
+          Array.from(selectedDocIds),
+          style
         );
 
         setState(prev => ({
@@ -228,6 +229,8 @@ const App: React.FC = () => {
           onViewChange={setActiveView}
           onSendMessage={handleSendMessage}
           buId={selectedRepo}
+          audioState={state.audioState}
+          onGenerateAudio={handleGenerateAudio}
         />
 
         <div className="flex-1 flex flex-col relative bg-white overflow-hidden">
@@ -237,17 +240,6 @@ const App: React.FC = () => {
               sources={state.sources}
               onSendMessage={handleSendMessage}
               isLoading={state.isChatLoading}
-              headerComponent={
-                state.sources.length > 0 ? (
-                  <AudioPlayer
-                    audioUrl={state.audioState.audioUrl}
-                    isLoading={state.audioState.isLoading}
-                    transcript={state.audioState.transcript}
-                    onGenerate={handleGenerateAudio}
-                    hasSources={state.sources.length > 0}
-                  />
-                ) : undefined
-              }
             />
           ) : (
             <MindMapView sources={state.sources} buId={selectedRepo} />

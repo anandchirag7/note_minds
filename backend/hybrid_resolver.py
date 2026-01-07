@@ -74,17 +74,47 @@ def run_vector_search(question: str):
     print(f"[Thread] Vector Retrieval finished in {time.time() - start:.2f}s")
     return context
 
-def run_hybrid_search(question: str, style: str = "medium"):
+def run_hybrid_search(question: str, history: List[Dict] = [], style: str = "medium"):
     print(f"DEBUG: Starting Parallel Hybrid Search for: '{question}' (Style: {style})")
     total_start = time.time()
     
+    # 1. Rephrase Question if History exists
+    search_query = question
+    if history and len(history) > 0:
+        print("DEBUG: History found, rephrasing question...")
+        try:
+            llm = get_llm()
+            # Convert history to string format
+            history_str = ""
+            for msg in history[-6:]: # Last 3 turns
+                role = msg.get('role', 'user')
+                content = msg.get('parts', [{'text': ''}])[0].get('text', '')
+                history_str += f"{role}: {content}\n"
+            
+            rephrase_prompt = f"""
+            Given the following conversation history and a follow-up question, rephrase the follow-up question to be a standalone query that captures all necessary context.
+            
+            History:
+            {history_str}
+            
+            Follow-up Question: {question}
+            
+            Standalone Question:"""
+            
+            rephrased = llm.invoke([HumanMessage(content=rephrase_prompt)]).content.strip()
+            print(f"DEBUG: Rephrased Question: '{rephrased}'")
+            search_query = rephrased
+        except Exception as e:
+            print(f"DEBUG: Rephrasing failed: {e}")
+            pass
+            
     graph_context = ""
     vector_context = ""
 
     # Execute in parallel
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as executor:
-        future_graph = executor.submit(run_graph_search, question)
-        future_vector = executor.submit(run_vector_search, question)
+        future_graph = executor.submit(run_graph_search, search_query)
+        future_vector = executor.submit(run_vector_search, search_query)
         
         # Wait for results
         graph_context = future_graph.result()
@@ -127,6 +157,26 @@ def run_hybrid_search(question: str, style: str = "medium"):
     - Cite sources if available (e.g. from Vector chunk metadata or Graph node properties).
     - If the info is conflicting, mention the discrepancy.
     - If no relevant info is found in either source, say so.
+
+    === CHART GENERATION ===
+    If the user asks for a chart/graph OR if the answer contains data suitable for visualization (e.g., comparisons, trends, distributions):
+    1. Identify the best chart type: 'bar', 'line', 'area', or 'pie'.
+    2. Generate a JSON object strictly following this schema inside a `json-chart` code block:
+    
+    ```json-chart
+    {{
+      "type": "bar", // or "line", "area", "pie"
+      "title": "Chart Title",
+      "xAxisLabel": "Category Name",
+      "yAxisLabel": "Value Label",
+      "data": [
+        {{ "name": "Category A", "value": 10 }},
+        {{ "name": "Category B", "value": 20 }}
+      ]
+    }}
+    ```
+    
+    Ensure the `json-chart` block is usually placed at the end of your answer.
     """
     
     llm = get_llm()
@@ -135,7 +185,17 @@ def run_hybrid_search(question: str, style: str = "medium"):
         HumanMessage(content=final_prompt)
     ])
     
-    return response.content
+    # Prepare sources list for frontend
+    # We can try to extract sources from vector_context/graph_context or just pass generic info
+    # For now, let's just return the answer text and we can parse sources if we improve the context builders later
+    # Actually, let's extract sources from vector path if possible, but the current function doesn't return the raw chunks.
+    # We will just return the answer for now.
+    
+    return {
+        "answer": response.content,
+        "sources": [], # To be improved: return actual source filenames
+        "reasoning": "Hybrid Search: Combined Graph + Vector retrieval."
+    }
 
 def main():
     parser = argparse.ArgumentParser(description="Hybrid RAG Resolver")

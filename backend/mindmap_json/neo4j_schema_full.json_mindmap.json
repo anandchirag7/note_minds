@@ -1,0 +1,146 @@
+{
+  "sections": [
+    {
+      "title": "Nodes",
+      "concepts": [],
+      "subsections": [
+        {
+          "title": "Chunk",
+          "concepts": [
+            {
+              "name": "Chunk",
+              "description": "Node type representing a text chunk",
+              "related_to": []
+            },
+            {
+              "name": "text",
+              "description": "String property of Chunk containing the chunk text",
+              "related_to": [
+                "Chunk"
+              ]
+            },
+            {
+              "name": "n_tokens",
+              "description": "Integer property of Chunk indicating the number of tokens",
+              "related_to": [
+                "Chunk"
+              ]
+            },
+            {
+              "name": "embedding",
+              "description": "List property of Chunk storing the vector embedding",
+              "related_to": [
+                "Chunk"
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "title": "Document",
+          "concepts": [
+            {
+              "name": "Document",
+              "description": "Node type representing a document",
+              "related_to": []
+            },
+            {
+              "name": "title",
+              "description": "String property of Document containing its title",
+              "related_to": [
+                "Document"
+              ]
+            },
+            {
+              "name": "file_path",
+              "description": "String property of Document indicating the file location",
+              "related_to": [
+                "Document"
+              ]
+            },
+            {
+              "name": "created_at",
+              "description": "Datetime property of Document indicating when it was created",
+              "related_to": [
+                "Document"
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "title": "Page",
+          "concepts": [
+            {
+              "name": "Page",
+              "description": "Node type representing a page within a document",
+              "related_to": []
+            },
+            {
+              "name": "number",
+              "description": "Integer property of Page indicating the page number",
+              "related_to": [
+                "Page"
+              ]
+            },
+            {
+              "name": "text",
+              "description": "String property of Page containing the page text",
+              "related_to": [
+                "Page"
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "title": "Relationships",
+      "concepts": [],
+      "subsections": [
+        {
+          "title": "CONTAINS",
+          "concepts": [
+            {
+              "name": "CONTAINS",
+              "description": "Relationship linking Document to Page",
+              "related_to": [
+                "Document",
+                "Page"
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "title": "HAS_CHUNK",
+          "concepts": [
+            {
+              "name": "HAS_CHUNK",
+              "description": "Relationship linking Page to Chunk",
+              "related_to": [
+                "Page",
+                "Chunk"
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "title": "NEXT",
+          "concepts": [
+            {
+              "name": "NEXT",
+              "description": "Relationship linking a Chunk to the next Chunk",
+              "related_to": [
+                "Chunk"
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+
+    Neural Networks and Deep Learning
+    
+    1. Introduction
+    Deep learning is a subset of machine learning based on artificial neural networks.
+    Learning can be supervised, semi-supervised or unsupervised.
+    
+    2. Architectures
+    Convolutional Neural Networks (CNNs) are used for image processing.
+    Recurrent Neural Networks (RNNs) are used for natural language processing.
+    Transformers are the state of the art for NLP.
+    
+    3. Applications
+    - Computer Vision
+    - Speech Recognition
+    - Natural Language Processing
+    

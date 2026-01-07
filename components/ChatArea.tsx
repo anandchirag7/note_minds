@@ -8,18 +8,21 @@ import { ChartRenderer } from './ChartRenderer';
 interface ChatAreaProps {
   messages: ChatMessage[];
   sources: Source[];
-  onSendMessage: (text: string) => void;
+  onSendMessage: (text: string, style?: string) => void;
   isLoading: boolean;
-  headerComponent?: React.ReactNode;
 }
 
 export const ChatArea: React.FC<ChatAreaProps> = ({
   messages,
   sources,
   onSendMessage,
-  isLoading,
-  headerComponent
+  isLoading
 }) => {
+  /* Style selection state */
+  const [answerStyle, setAnswerStyle] = React.useState('medium');
+  const [showStyleMenu, setShowStyleMenu] = React.useState(false);
+
+  /* Missing state variables restored */
   const [input, setInput] = React.useState('');
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
@@ -27,14 +30,38 @@ export const ChatArea: React.FC<ChatAreaProps> = ({
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const styleMenuRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     scrollToBottom();
   }, [messages]);
 
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (styleMenuRef.current && !styleMenuRef.current.contains(event.target as Node)) {
+        setShowStyleMenu(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
+
+  const styles = [
+    { id: 'direct', label: 'Direct', desc: 'One-line answer' },
+    { id: 'short', label: 'Short', desc: 'Concise summary (~100 words)' },
+    { id: 'medium', label: 'Medium', desc: 'Balanced explanation (~200 words)' },
+    { id: 'long', label: 'Long', desc: 'Detailed explanation (~400 words)' },
+    { id: 'detailed', label: 'Detailed', desc: 'Comprehensive report (~800 words)' },
+  ];
+
+  /* Update submit handler to pass style */
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!input.trim() || isLoading) return;
-    onSendMessage(input);
+    /* Pass style as second argument - requires updating prop type in parent if strict */
+    /* TypeScript might complain if we don't cast or update interface */
+    /* We'll update the interface below */
+    onSendMessage(input, answerStyle);
     setInput('');
   };
 
@@ -55,21 +82,8 @@ export const ChatArea: React.FC<ChatAreaProps> = ({
       {/* Messages */}
       <div className="flex-1 overflow-y-auto p-4 md:p-8 space-y-6">
 
-        {headerComponent && (
-          <div className="mb-2">
-            {headerComponent}
-          </div>
-        )}
-
-
         {messages.map((msg) => (
           <div key={msg.id} className={`flex gap-4 max-w-3xl mx-auto ${msg.role === 'user' ? 'justify-end' : ''}`}>
-            {msg.role === 'model' && (
-              <div className="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center shrink-0 mt-1">
-                <Bot size={16} className="text-primary" />
-              </div>
-            )}
-
             <div className={`flex-1 overflow-hidden ${msg.role === 'user' ? 'bg-slate-100 text-slate-800 rounded-2xl rounded-tr-sm px-5 py-3 max-w-[80%]' : ''}`}>
               {msg.isError ? (
                 <div className="flex items-center gap-2 text-red-500 bg-red-50 p-3 rounded-lg">
@@ -77,7 +91,7 @@ export const ChatArea: React.FC<ChatAreaProps> = ({
                   <p>{msg.text}</p>
                 </div>
               ) : (
-                <div className={`prose prose-sm prose-slate max-w-none ${msg.role === 'user' ? 'text-right' : ''}`}>
+                <div className={msg.role === 'model' ? "prose prose-sm prose-slate max-w-none" : ""}>
 
                   {/* Agent Reasoning Block */}
                   {msg.reasoning && (
@@ -98,9 +112,7 @@ export const ChatArea: React.FC<ChatAreaProps> = ({
                     components={{
                       code({ node, inline, className, children, ...props }: any) {
                         const match = /language-(\w+)/.exec(className || '');
-                        const isChart = !inline && match && (match[1] === 'chart' || match[1] === 'json-chart');
-
-                        if (isChart) {
+                        if (!inline && match && (match[1] === 'chart' || match[1] === 'json-chart')) {
                           return <ChartRenderer code={String(children).replace(/\n$/, '')} />;
                         }
                         return <code className={className} {...props}>{children}</code>;
@@ -132,19 +144,10 @@ export const ChatArea: React.FC<ChatAreaProps> = ({
                 </div>
               )}
             </div>
-
-            {msg.role === 'user' && (
-              <div className="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center shrink-0 mt-1">
-                <User size={16} className="text-slate-500" />
-              </div>
-            )}
           </div>
         ))}
         {isLoading && (
           <div className="flex gap-4 max-w-3xl mx-auto">
-            <div className="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center shrink-0 mt-1">
-              <Bot size={16} className="text-primary" />
-            </div>
             <div className="flex items-center gap-1.5 p-4">
               <span className="w-2 h-2 bg-slate-300 rounded-full animate-bounce"></span>
               <span className="w-2 h-2 bg-slate-300 rounded-full animate-bounce delay-75"></span>
@@ -157,13 +160,46 @@ export const ChatArea: React.FC<ChatAreaProps> = ({
 
       {/* Input Area */}
       <div className="p-4 bg-white border-t border-slate-100 z-10">
-        <div className="max-w-3xl mx-auto relative">
+        <div className="max-w-3xl mx-auto relative flex flex-col gap-2">
+
+          {/* Style Selector */}
+          <div className="flex items-center justify-between px-2">
+            <div className="relative" ref={styleMenuRef}>
+              <button
+                onClick={() => setShowStyleMenu(!showStyleMenu)}
+                className="flex items-center gap-2 text-xs font-medium text-slate-500 hover:text-indigo-600 transition-colors px-2 py-1 rounded-md hover:bg-slate-50"
+                type="button"
+              >
+                <Sparkles size={14} />
+                <span>Answer Style: <span className="text-slate-700">{styles.find(s => s.id === answerStyle)?.label}</span></span>
+              </button>
+
+              {showStyleMenu && (
+                <div className="absolute bottom-full left-0 mb-2 w-64 bg-white rounded-xl shadow-xl border border-slate-100 py-1 overflow-hidden z-20">
+                  <div className="px-3 py-2 bg-slate-50 border-b border-slate-100 text-[10px] font-bold text-slate-400 uppercase tracking-wider">
+                    Select Detail Level
+                  </div>
+                  {styles.map(s => (
+                    <button
+                      key={s.id}
+                      onClick={() => { setAnswerStyle(s.id); setShowStyleMenu(false); }}
+                      className={`w-full text-left px-4 py-2 text-sm flex flex-col gap-0.5 hover:bg-indigo-50 transition-colors ${answerStyle === s.id ? 'bg-indigo-50/50 text-indigo-700' : 'text-slate-600'}`}
+                    >
+                      <span className="font-medium">{s.label}</span>
+                      <span className="text-[10px] text-slate-400">{s.desc}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+
           <form onSubmit={handleSubmit} className="relative">
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask a question about your sources..."
+              placeholder={`Ask a question (${styles.find(s => s.id === answerStyle)?.label} style)...`}
               className="w-full pl-6 pr-14 py-4 bg-slate-50 border border-slate-200 rounded-full focus:outline-none focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all shadow-sm"
               disabled={isLoading}
             />
@@ -175,11 +211,6 @@ export const ChatArea: React.FC<ChatAreaProps> = ({
               <Send size={18} />
             </button>
           </form>
-          <div className="text-center mt-2">
-            <p className="text-[10px] text-slate-400">
-              Gemini can make mistakes. Check important info.
-            </p>
-          </div>
         </div>
       </div>
     </div >

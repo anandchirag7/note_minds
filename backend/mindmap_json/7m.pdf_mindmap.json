@@ -1,0 +1,168 @@
+{
+  "sections": [
+    {
+      "title": "Specifications",
+      "concepts": [
+        {
+          "name": "Frequency Range",
+          "description": "10\u202fMHz\u202f~\u202f114\u202fMHz (covers 7M\u201112.000MAAJ\u2011T to 7M\u201150.000MAAHV\u2011T series).",
+          "related_to": [
+            "Motional Resistance (ESR)",
+            "Load Capacitance",
+            "Frequency Tolerance",
+            "Frequency Stability"
+          ]
+        },
+        {
+          "name": "Motional Resistance (ESR)",
+          "description": "Fundamental: 60\u202f\u03a9\u202fMax.; 3rd Overtone: 80\u202f\u03a9\u202fMax.",
+          "related_to": [
+            "Frequency Range",
+            "Aging"
+          ]
+        },
+        {
+          "name": "Aging",
+          "description": "\u00b13\u202fppm\u202fMax. (measured at 25\u202f\u00b0C\u202f\u00b1\u202f3\u202f\u00b0C during the first year).",
+          "related_to": [
+            "Frequency Tolerance",
+            "Motional Resistance (ESR)"
+          ]
+        },
+        {
+          "name": "Storage Temperature Range (TSTR)",
+          "description": "-40\u202f\u00b0C\u202f~\u202f+85\u202f\u00b0C (standard grade) or -40\u202f\u00b0C\u202f~\u202f+125\u202f\u00b0C (high\u2011temperature grade).",
+          "related_to": [
+            "Operating Temperature Range"
+          ]
+        },
+        {
+          "name": "Drive Level (DL)",
+          "description": "1\u202f~\u202f200\u202f\u00b5W (100\u202f\u00b5W typical).",
+          "related_to": [
+            "Frequency Range",
+            "Load Capacitance"
+          ]
+        },
+        {
+          "name": "Load Capacitance (CL)",
+          "description": "Selectable values: 6\u202fpF, 7\u202fpF, 8\u202fpF, 9\u202fpF, 10\u202fpF, 12\u202fpF, 16\u202fpF, 18\u202fpF, 20\u202fpF.",
+          "related_to": [
+            "Frequency Range",
+            "Drive Level",
+            "Frequency Tolerance"
+          ]
+        },
+        {
+          "name": "Shunt Capacitance (C0)",
+          "description": "Maximum 3\u202fpF.",
+          "related_to": [
+            "Load Capacitance"
+          ]
+        },
+        {
+          "name": "Operating Temperature Range (TOTR)",
+          "description": "-20\u202f\u00b0C\u202f~\u202f+70\u202f\u00b0C (standard grade) or -30\u202f\u00b0C\u202f~\u202f+85\u202f\u00b0C (extended grade).",
+          "related_to": [
+            "Frequency Stability",
+            "Storage Temperature Range (TSTR)"
+          ]
+        },
+        {
+          "name": "Frequency Stability (Fstab)",
+          "description": "Typical ppm limits over TOTR: \u00b130\u202fppm (\u201120\u202f\u00b0C\u202f~\u202f+70\u202f\u00b0C), \u00b120\u202fppm (\u201120\u202f\u00b0C\u202f~\u202f+70\u202f\u00b0C), \u00b110\u202fppm (\u201130\u202f\u00b0C\u202f~\u202f+85\u202f\u00b0C), etc.",
+          "related_to": [
+            "Operating Temperature Range (TOTR)",
+            "Frequency Tolerance"
+          ]
+        },
+        {
+          "name": "Frequency Tolerance (Ftol)",
+          "description": "\u00b130\u202fppm, \u00b120\u202fppm, or \u00b110\u202fppm at 25\u202f\u00b0C (coded A, D, E, etc.).",
+          "related_to": [
+            "Frequency Range",
+            "Frequency Stability (Fstab)",
+            "Load Capacitance (CL)"
+          ]
+        },
+        {
+          "name": "Electrical Characteristics",
+          "description": "RoHS compliant, Pb\u2011free, ceramic SMD package, external dimensions 3.2\u202fmm\u202f\u00d7\u202f2.5\u202fmm\u202f\u00d7\u202f0.7\u202fmm.",
+          "related_to": [
+            "Dimensions",
+            "Packaging Method"
+          ]
+        }
+      ],
+      "subsections": []
+    },
+    {
+      "title": "Physical Characteristics",
+      "concepts": [
+        {
+          "name": "Dimensions",
+          "description": "Length 3.2\u202fmm, Width 2.5\u202fmm, Height 0.7\u202fmm (SMD package).",
+          "related_to": [
+            "Electrical Characteristics",
+            "Packaging Method"
+          ]
+        },
+        {
+          "name": "Packaging Method",
+          "description": "Tape & Reel (denoted by code T).",
+          "related_to": [
+            "Dimensions",
+            "Reflow Profile"
+          ]
+        },
+        {
+          "name": "Reflow Profile",
+          "description": "Peak 260\u202f\u00b0C \u00b110\u202f\u00b0C for 10\u202fs min; solder melt 220\u202f\u00b0C \u00b110\u202f\u00b0C for 60\u202fs min.",
+          "related_to": [
+            "Packaging Method"
+          ]
+        }
+      ],
+      "subsections": []
+    },
+    {
+      "title": "Commercial",
+      "concepts": [
+        {
+          "name": "Applications",
+          "description": "Bluetooth, Wireless LAN, cellular phones, pagers, DSC, displays, TVs, consumer products, computer peripherals.",
+          "related_to": [
+            "Features",
+            "Frequency Range"
+          ]
+        },
+        {
+          "name": "Features",
+          "description": "Broad frequency coverage (10\u2011114\u202fMHz), low aging crystals, various load capacitance options, RoHS compliance.",
+          "related_to": [
+            "Applications",
+            "Frequency Tolerance"
+          ]
+        },
+        {
+          "name": "Ordering Information",
+          "description": "Part numbers encode frequency, tolerance, load capacitance and packaging (e.g., 7M\u201112.000MAAJ\u2011T).",
+          "related_to": [
+            "Frequency Range",
+            "Frequency Tolerance",
+            "Load Capacitance (CL)",
+            "Packaging Method"
+          ]
+        },
+        {
+          "name": "Authorized Distributor",
+          "description": "Mouser Electronics \u2013 provides pricing, inventory, delivery and lifecycle data.",
+          "related_to": [
+            "Ordering Information"
+          ]
+        }
+      ],
+      "subsections": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+INFO:services.universal_ingestion:Exported text to D:\Python Apps\python projects\note-minds\backend\services\..\extracted_data\test_feature_doc.pdf.txt
+INFO:services.universal_ingestion:Generating MindMap JSON for test_feature_doc.pdf...
+INFO:services.universal_ingestion:LLM Response received. Type: <class 'str'>
+INFO:services.universal_ingestion:Extracted content length: 3734
+INFO:services.universal_ingestion:Extracted JSON candidate length: 3722
+INFO:services.universal_ingestion:Attempting json.loads...
+INFO:services.universal_ingestion:json.loads successful
+INFO:services.universal_ingestion:Writing to D:\Python Apps\python projects\note-minds\backend\services\..\mindmap_json\test_feature_doc.pdf_mindmap.json...
+INFO:services.universal_ingestion:Saved MindMap JSON to D:\Python Apps\python projects\note-minds\backend\services\..\mindmap_json\test_feature_doc.pdf_mindmap.json

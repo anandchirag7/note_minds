@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Plus, FileText, Trash2, X, Upload, Loader2, MessageSquare, Network, Sparkles, ChevronDown, ChevronUp } from 'lucide-react';
-import { Source, ViewType } from '../types';
+import { Source, ViewType, AudioState } from '../types';
+import { AudioPlayer } from './AudioPlayer';
 import { SOURCE_COLORS } from '../constants';
 import { uploadFiles } from '../services/api';
 // Removing local parsers as we use backend now
@@ -18,6 +19,8 @@ interface SourceManagerProps {
   backendDocuments?: { id: string, title: string }[];
   selectedDocIds?: Set<string>;
   onToggleDocument?: (id: string) => void;
+  audioState: AudioState;
+  onGenerateAudio: () => void;
 }
 
 export const SourceManager: React.FC<SourceManagerProps> = ({
@@ -30,7 +33,9 @@ export const SourceManager: React.FC<SourceManagerProps> = ({
   buId,
   backendDocuments = [],
   selectedDocIds = new Set(),
-  onToggleDocument = () => { }
+  onToggleDocument = () => { },
+  audioState,
+  onGenerateAudio
 }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isSuggestionsOpen, setIsSuggestionsOpen] = useState(true);
@@ -242,109 +247,122 @@ export const SourceManager: React.FC<SourceManagerProps> = ({
         </div>
       </div>
 
+      {/* Audio Player Section */}
+      <div className="p-4 border-t border-slate-200 bg-white">
+        <AudioPlayer
+          audioUrl={audioState.audioUrl}
+          isLoading={audioState.isLoading}
+          transcript={audioState.transcript}
+          onGenerate={onGenerateAudio}
+          hasSources={sources.length > 0}
+        />
+      </div>
+
       {/* Modal */}
-      {isModalOpen && (
-        <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl w-full max-w-lg shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
-            <div className="p-4 border-b border-slate-100 flex justify-between items-center">
-              <h3 className="font-semibold text-lg">Add Source</h3>
-              <button onClick={resetModal} className="p-1 hover:bg-slate-100 rounded-full">
-                <X size={20} />
-              </button>
-            </div>
+      {
+        isModalOpen && (
+          <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
+            <div className="bg-white rounded-2xl w-full max-w-lg shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+              <div className="p-4 border-b border-slate-100 flex justify-between items-center">
+                <h3 className="font-semibold text-lg">Add Source</h3>
+                <button onClick={resetModal} className="p-1 hover:bg-slate-100 rounded-full">
+                  <X size={20} />
+                </button>
+              </div>
 
-            <div className="p-2 flex gap-2 border-b border-slate-100 bg-slate-50">
-              <button
-                onClick={() => setActiveTab('text')}
-                className={`flex-1 py-2 text-sm font-medium rounded-lg transition-colors ${activeTab === 'text' ? 'bg-white shadow text-primary' : 'text-slate-500 hover:bg-slate-100'}`}
-              >
-                Paste Text
-              </button>
-              <button
-                onClick={() => setActiveTab('file')}
-                className={`flex-1 py-2 text-sm font-medium rounded-lg transition-colors ${activeTab === 'file' ? 'bg-white shadow text-primary' : 'text-slate-500 hover:bg-slate-100'}`}
-              >
-                Upload File
-              </button>
-            </div>
+              <div className="p-2 flex gap-2 border-b border-slate-100 bg-slate-50">
+                <button
+                  onClick={() => setActiveTab('text')}
+                  className={`flex-1 py-2 text-sm font-medium rounded-lg transition-colors ${activeTab === 'text' ? 'bg-white shadow text-primary' : 'text-slate-500 hover:bg-slate-100'}`}
+                >
+                  Paste Text
+                </button>
+                <button
+                  onClick={() => setActiveTab('file')}
+                  className={`flex-1 py-2 text-sm font-medium rounded-lg transition-colors ${activeTab === 'file' ? 'bg-white shadow text-primary' : 'text-slate-500 hover:bg-slate-100'}`}
+                >
+                  Upload File
+                </button>
+              </div>
 
-            <div className="p-6 overflow-y-auto">
-              {activeTab === 'text' ? (
-                <div className="space-y-4">
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-500 mb-1 uppercase tracking-wider">Title</label>
-                    <input
-                      className="w-full px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20"
-                      placeholder="My Document"
-                      value={title}
-                      onChange={e => setTitle(e.target.value)}
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-500 mb-1 uppercase tracking-wider">Content</label>
-                    <textarea
-                      className="w-full h-48 px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 resize-none"
-                      placeholder="Paste your text here..."
-                      value={pastedText}
-                      onChange={e => setPastedText(e.target.value)}
-                    />
-                  </div>
-                  <button
-                    onClick={handleAddText}
-                    disabled={!title || !pastedText}
-                    className="w-full bg-primary text-white py-2.5 rounded-lg font-medium disabled:opacity-50 hover:bg-primary/90 transition-colors"
-                  >
-                    Add Source
-                  </button>
-                </div>
-              ) : (
-                <div className="text-center py-12 relative">
-                  {isProcessing ? (
-                    <div className="flex flex-col items-center justify-center w-full">
-                      <div className="flex items-center gap-2 mb-4 bg-indigo-50 px-4 py-2 rounded-full text-primary">
-                        <Loader2 className="w-5 h-5 animate-spin" />
-                        <span className="font-medium text-sm">Ingesting Data...</span>
-                      </div>
-
-                      <div className="w-full max-w-sm space-y-2 text-left bg-slate-50 p-4 rounded-xl max-h-60 overflow-y-auto border border-slate-100">
-                        {uploadProgress.map((p, idx) => (
-                          <div key={idx} className="flex items-center gap-3 text-sm">
-                            <span className={`w-2 h-2 rounded-full ${p.step === 'failed' ? 'bg-red-500' : p.step === 'completed' || p.step === 'skipped' ? 'bg-green-500' : 'bg-blue-500 animate-pulse'}`}></span>
-                            <div className="flex-1">
-                              <p className="font-medium text-slate-700">{p.filename}</p>
-                              <p className="text-xs text-slate-500">{p.message}</p>
-                            </div>
-                          </div>
-                        ))}
-                        {uploadProgress.length === 0 && <p className="text-center text-slate-400 text-xs">Waiting for server...</p>}
-                      </div>
+              <div className="p-6 overflow-y-auto">
+                {activeTab === 'text' ? (
+                  <div className="space-y-4">
+                    <div>
+                      <label className="block text-xs font-semibold text-slate-500 mb-1 uppercase tracking-wider">Title</label>
+                      <input
+                        className="w-full px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20"
+                        placeholder="My Document"
+                        value={title}
+                        onChange={e => setTitle(e.target.value)}
+                      />
                     </div>
-                  ) : (
-                    <>
-                      <div className="w-16 h-16 bg-blue-50 text-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                        <Upload size={24} />
+                    <div>
+                      <label className="block text-xs font-semibold text-slate-500 mb-1 uppercase tracking-wider">Content</label>
+                      <textarea
+                        className="w-full h-48 px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 resize-none"
+                        placeholder="Paste your text here..."
+                        value={pastedText}
+                        onChange={e => setPastedText(e.target.value)}
+                      />
+                    </div>
+                    <button
+                      onClick={handleAddText}
+                      disabled={!title || !pastedText}
+                      className="w-full bg-primary text-white py-2.5 rounded-lg font-medium disabled:opacity-50 hover:bg-primary/90 transition-colors"
+                    >
+                      Add Source
+                    </button>
+                  </div>
+                ) : (
+                  <div className="text-center py-12 relative">
+                    {isProcessing ? (
+                      <div className="flex flex-col items-center justify-center w-full">
+                        <div className="flex items-center gap-2 mb-4 bg-indigo-50 px-4 py-2 rounded-full text-primary">
+                          <Loader2 className="w-5 h-5 animate-spin" />
+                          <span className="font-medium text-sm">Ingesting Data...</span>
+                        </div>
+
+                        <div className="w-full max-w-sm space-y-2 text-left bg-slate-50 p-4 rounded-xl max-h-60 overflow-y-auto border border-slate-100">
+                          {uploadProgress.map((p, idx) => (
+                            <div key={idx} className="flex items-center gap-3 text-sm">
+                              <span className={`w-2 h-2 rounded-full ${p.step === 'failed' ? 'bg-red-500' : p.step === 'completed' || p.step === 'skipped' ? 'bg-green-500' : 'bg-blue-500 animate-pulse'}`}></span>
+                              <div className="flex-1">
+                                <p className="font-medium text-slate-700">{p.filename}</p>
+                                <p className="text-xs text-slate-500">{p.message}</p>
+                              </div>
+                            </div>
+                          ))}
+                          {uploadProgress.length === 0 && <p className="text-center text-slate-400 text-xs">Waiting for server...</p>}
+                        </div>
                       </div>
-                      <h4 className="text-slate-900 font-medium mb-1">Upload Files</h4>
-                      <p className="text-slate-500 text-sm mb-6">Supports PDF, DOCX, PPTX, Excel, CSV, TXT</p>
-                      <label className="cursor-pointer bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 px-4 py-2 rounded-lg font-medium transition-colors inline-block">
-                        Choose Files
-                        <input
-                          type="file"
-                          className="hidden"
-                          multiple
-                          accept=".txt,.md,.json,.csv,.xlsx,.xls,.pdf,.docx,.doc,.pptx,.ppt"
-                          ref={fileInputRef}
-                          onChange={handleFileUpload}
-                        />
-                      </label>
-                    </>
-                  )}
-                </div>
-              )}
+                    ) : (
+                      <>
+                        <div className="w-16 h-16 bg-blue-50 text-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                          <Upload size={24} />
+                        </div>
+                        <h4 className="text-slate-900 font-medium mb-1">Upload Files</h4>
+                        <p className="text-slate-500 text-sm mb-6">Supports PDF, DOCX, PPTX, Excel, CSV, TXT</p>
+                        <label className="cursor-pointer bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 px-4 py-2 rounded-lg font-medium transition-colors inline-block">
+                          Choose Files
+                          <input
+                            type="file"
+                            className="hidden"
+                            multiple
+                            accept=".txt,.md,.json,.csv,.xlsx,.xls,.pdf,.docx,.doc,.pptx,.ppt"
+                            ref={fileInputRef}
+                            onChange={handleFileUpload}
+                          />
+                        </label>
+                      </>
+                    )}
+                  </div>
+                )}
+              </div>
             </div>
           </div>
-        </div>
-      )}
-    </div>
+        )
+      }
+    </div >
   );
 };

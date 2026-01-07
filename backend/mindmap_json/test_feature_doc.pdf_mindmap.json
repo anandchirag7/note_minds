@@ -1,0 +1,119 @@
+{
+  "sections": [
+    {
+      "title": "Introduction",
+      "concepts": [
+        {
+          "name": "deep learning",
+          "description": "A subset of machine learning that is based on artificial neural networks.",
+          "related_to": [
+            "machine learning",
+            "artificial neural networks",
+            "supervised learning",
+            "semi-supervised learning",
+            "unsupervised learning"
+          ]
+        },
+        {
+          "name": "machine learning",
+          "description": "A field of artificial intelligence that focuses on algorithms that improve through experience.",
+          "related_to": [
+            "deep learning"
+          ]
+        },
+        {
+          "name": "artificial neural networks",
+          "description": "Computational models inspired by the structure of the human brain, forming the basis of deep learning.",
+          "related_to": [
+            "deep learning"
+          ]
+        },
+        {
+          "name": "supervised learning",
+          "description": "A learning paradigm where the model is trained on labeled data.",
+          "related_to": [
+            "deep learning"
+          ]
+        },
+        {
+          "name": "semi-supervised learning",
+          "description": "A learning paradigm that uses a mix of labeled and unlabeled data.",
+          "related_to": [
+            "deep learning"
+          ]
+        },
+        {
+          "name": "unsupervised learning",
+          "description": "A learning paradigm that discovers patterns in data without labeled examples.",
+          "related_to": [
+            "deep learning"
+          ]
+        }
+      ],
+      "subsections": []
+    },
+    {
+      "title": "Architectures",
+      "concepts": [
+        {
+          "name": "Convolutional Neural Networks (CNNs)",
+          "description": "Neural network architecture primarily used for image processing tasks.",
+          "related_to": [
+            "deep learning",
+            "computer vision"
+          ]
+        },
+        {
+          "name": "Recurrent Neural Networks (RNNs)",
+          "description": "Neural network architecture designed for sequential data, commonly used in natural language processing.",
+          "related_to": [
+            "deep learning",
+            "natural language processing",
+            "speech recognition"
+          ]
+        },
+        {
+          "name": "Transformers",
+          "description": "State\u2011of\u2011the\u2011art neural architecture for natural language processing tasks.",
+          "related_to": [
+            "deep learning",
+            "natural language processing",
+            "RNNs"
+          ]
+        }
+      ],
+      "subsections": []
+    },
+    {
+      "title": "Applications",
+      "concepts": [
+        {
+          "name": "Computer Vision",
+          "description": "Application area involving interpretation of visual data, often using CNNs.",
+          "related_to": [
+            "Convolutional Neural Networks (CNNs)",
+            "deep learning"
+          ]
+        },
+        {
+          "name": "Speech Recognition",
+          "description": "Application area that converts spoken language into text, frequently employing RNNs.",
+          "related_to": [
+            "Recurrent Neural Networks (RNNs)",
+            "deep learning"
+          ]
+        },
+        {
+          "name": "Natural Language Processing",
+          "description": "Application area focused on the interaction between computers and human language, using Transformers and RNNs.",
+          "related_to": [
+            "Transformers",
+            "Recurrent Neural Networks (RNNs)",
+            "deep learning"
+          ]
+        }
+      ],
+      "subsections": []
+    }
+  ]
+}

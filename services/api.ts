@@ -42,7 +42,8 @@ export const chatWithBackend = async (
     message: string,
     buId: string,
     history: any[],
-    docIds?: string[]
+    docIds?: string[],
+    style: string = 'medium'
 ) => {
     const formData = new FormData();
     formData.append('message', message);
@@ -51,6 +52,7 @@ export const chatWithBackend = async (
     if (docIds && docIds.length > 0) {
         formData.append('doc_ids', JSON.stringify(docIds));
     }
+    formData.append('style', style);
 
     const response = await fetch(`${API_BASE_URL}/chat`, {
         method: 'POST',
